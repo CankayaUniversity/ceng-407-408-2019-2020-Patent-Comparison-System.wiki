@@ -4,8 +4,8 @@
 - [x] Project Proposal Form Submission
 - [x] Project Selection Form Submission
 - [x] Opening a Github account and Creating a Project Group
-- [ ] Meeting with Our Supervisor and Planning the Operation of the Project
-- [ ] Project Work Plan (Will be preparedas Github wiki page)
+- [x] Meeting with Our Supervisor and Planning the Operation of the Project
+- [x] Project Work Plan (Will be preparedas Github wiki page)
 - [ ] Research and Collection of Information for Literature Review Document
 - [ ] Literature Review Document Submission
 - [ ] SRS (Software Requirements Specification)
