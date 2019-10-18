@@ -1,5 +1,3 @@
-# Tasks in The Project
-
 - [x] Project and Support Company Search
 - [x] Meeting with the Company and Detailling the Project
 - [x] Project Definition and Specification
