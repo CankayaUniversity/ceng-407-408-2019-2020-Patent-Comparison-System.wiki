@@ -27,7 +27,8 @@ This thesis will increase the quality of patent search strategies in terms of ti
 The invention is defined as the solution of a technical problem in industry. The most convenient way for an individual to benefit from the invention is to provide patent protection for the invention. The transformation of an invention into a patent, in other words, the registration of a patent as a result of the process, begins with the application of the inventor to a patent office. invention patent applications have often engage in Turkey in the Turkish Patent Institute. 
 The steps of turning an invention into a patent are shown in figure1.
 
-  ## FOTOGRAF EKLENECEK
+ ![image](https://user-images.githubusercontent.com/48414530/68037873-c4b7e680-fcd9-11e9-8054-6282d455a818.png)
+
 
 TPE has 45 patent classes. The purpose of our project is to find out which patent belongs to which class and then examine if there is another patent in that class with the same content. To do this, the process we first do in data warehouse is to reveal the relationships in the internal structure of the data, to find the clusters and the structures of the clusters, to make various predictions based on the existing data, to solve the internal structure of the data in short. Clustering is just one example. In this way, we will have the chance to distinguish the most similar patents of the same class and will be an important detail for us since the new patent is constantly published. In consideration of these criteria and in the light of the articles we have summarized below, we will make our project.
 
