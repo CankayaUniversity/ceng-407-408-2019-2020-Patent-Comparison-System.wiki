@@ -1,4 +1,4 @@
 * Öznur ÖZTÜRK - 201511045
-* Özlem Simay CELKAN - 201511027
+* Özlem Simay CELKAN - 201511009
 * Mert KIZILDAĞ - 201411032
-* Neval Zeynep GÜNDEŞLİ - 201511009
+* Neval Zeynep GÜNDEŞLİ - 201511027
