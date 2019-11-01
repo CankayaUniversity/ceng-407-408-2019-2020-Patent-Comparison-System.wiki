@@ -1,7 +1,7 @@
 * [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#abstract) 
 * [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#introduction)
 * [How to Get a Patent ?](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#how-to-get-a-patent-)
-* [Process](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#processes)
+*  [Process](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#processes)
  * [Fees](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#fees)
 * [Patent Searching](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#patent-searching)
  * [Espacenet](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#espacenet)
