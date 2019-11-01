@@ -17,7 +17,6 @@
 * [REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#references)
 
 #                      REVIEW OF PATENT PUBLISHING PROCESSES AND PATENT COMPARISON
-#                  ÖZLEM SİMAY CELKAN-ÖZNUR ÖZTÜRK-MERT KIZILDAĞ-NEVAL ZEYNEP GÜNDEŞLİ
 
 ## Abstract
 
