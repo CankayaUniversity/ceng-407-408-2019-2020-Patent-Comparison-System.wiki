@@ -1,19 +1,20 @@
 * [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#abstract) 
-* Introduction
-* How to Get a Patent ?
- * Process
- * Fees
-* Patent Searching
- * Espacenet
- * CIPO 
- * Google Patents
- * Free Patents Online
-* Mapping Patent Classifications
- * Methods
- * Data
- * Distance Measures
- * Clustering
- * Portfolios
+* [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#introduction)
+* [How to Get a Patent ?](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#how-to-get-a-patent-)
+ * [Process](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#processes)
+ * [Fees](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#fees)
+* [Patent Searching](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#patent-searching)
+ * [Espacenet](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#espacenet)
+ * [CIPO](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#cipo)
+ * [Google Patents](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#google-patents)
+ * [Free Patents Online](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#free-patents-online)
+* [Mapping Patent Classifications](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#mapping-patent-classifications)
+ * [Methods](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#methods)
+ * [Data](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#data)
+ * [Distance Measures](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#distance-measures)
+ * [Clustering](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#clustering)
+ * [Portfolios](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#portfolios)
+* [REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#references)
 
 # Abstract
 
@@ -84,9 +85,37 @@ This article describes the Cooperative Patent Classifications (CPC), classificat
 
 # Methods
 There are multiple methods for patent classification. These are data, distance measures, clustering and portfolios. I will briefly explain these methods.
-* Data: On January 11, 2017, patent data was collected from USPTO and Patents View3. The data set contains 5,175,268 utility patents. Each patent is classified in one or more CPC classes. in this way we can classify data sets from the past to the present.
-* Distance Measures : The 5M+ patents cite 7,203,533 patents. First, in article constructed a 2-mode matrix of the 654 classes. This matrix was then used for computing the symmetrical 1-mode matrices of 654 * 654 Jaccard and cosine values, respectively. 
+# Data
+On January 11, 2017, patent data was collected from USPTO and Patents View3. The data set contains 5,175,268 utility patents. Each patent is classified in one or more CPC classes. in this way we can classify data sets from the past to the present.
+# Distance Measures
+The 5M+ patents cite 7,203,533 patents. First, in article constructed a 2-mode matrix of the 654 classes. This matrix was then used for computing the symmetrical 1-mode matrices of 654 * 654 Jaccard and cosine values, respectively. 
 Equations (1) and (2) provide the formulas for calculating Jaccard and cosine similarity between two random variables.
+
+![image](https://user-images.githubusercontent.com/48414530/68027816-66ccd400-fcc4-11e9-89fd-198e4b057597.png)
+
+The Jaccard matrix is based on counting the cited patents as binary whereas numerical values can be used for computing cosine values: a patent can be cited more than once in a CPC-class of citing patents.
+The cosine can be considered as a proximity measure in the vector space and (1 − cosine) thus provides a distance measure.
+
+# Clustering
+Both the Jaccard and the cosine matrices were decomposed using the routine decomp.exe . classification is made through top-down hierarchical clustering. Jaccard and cosine values generated on the basis of the 2-mode matrix of patents versus classes can be very small since these matrices are sparse. During the decomposition, for example, VOSviewer saves files with fewer decimals than the cosine values so that these values are rounded to zero. This inflates the modularity and generates small clusters.
+In order to avoid this effect, we multiplied all values by 1000. For the global map, this makes no difference in the case of cosine values and hardly any difference for a map based on Jaccard values; but the larger values improve the decomposition because the additional zeros otherwise increase the number of small clusters. However, the larger values can no longer be used for the distance measurement because they can be larger than one. For this reason, we use the cosine between aggregated citations among classes as the proximity measure in the routines about portfolio management.
+
+# Portfolios
+Overlays on maps can be used for portfolio management by science-policy makers and R&D management. We add to the portfolio mapping, the option of a “difference map” so that one can visually compare two portfolios in a single map, indicated with two different colors. Using the routine one can first retrieve a specific patent set using any search string valid in the USPTO search interface. The routine then generates a file vos.txt that can be read by VOSviewer and generate overlays. In order to facilitate comparisons among sets a column variable is added to a file matrix.dbf for each run. 
+This file can be read into programs such as SPSS for statistical analysis.The routine CPC.exe first asks for a name of the sample that is used to label the column and row variables added. The routine is technically similar to the one defined in Kogler et al for IPC classes, but based on the improved map using CPC-4.  The routine CPC2.exe asks for two sets of downloaded patents in order to generate a difference map. Difference maps can be used for comparing portfolios of different units of analysis.
+
+# REFERENCES
+[1] Patent Database Comparison: Everything You Need to Know (2019). [Online] Available at: https://www.upcounsel.com/patent-database-comparison
+
+[2] Ragıp Emre Beyin,PATENT ARAŞTIRMA STRATEJİLERİNİN KALİTESİNİN GELİŞTİRİLMESİ (2008). [Online] Available at: http://www.teknolojitransferi.gov.tr/TeknolojiTransferPlatformu/resources/temp/153B4A72-2DC1-4A9C-BD39-38C8E6275701.pdf;jsessionid=F3EC7CA28BC67BA9DE434898237B06E5
+
+[3] Ragıp Emre Beyin,PATENT ARAŞTIRMA STRATEJİLERİNİN KALİTESİNİN GELİŞTİRİLMESİ (2008). [Online] Available at: http://www.teknolojitransferi.gov.tr/TeknolojiTransferPlatformu/resources/temp/153B4A72-2DC1-4A9C-BD39-38C8E6275701.pdf;jsessionid=F3EC7CA28BC67BA9DE434898237B06E5
+
+[4] 2017 SINIFLANDIRMA LİSTESİ(2017)[Online] Available at: https://www.turkpatent.gov.tr/TURKPATENT/commonContent/MClassification/
+
+[5] Mapping patent classifications: portfolio and statistical analysis, and the comparison of strengths and weaknesses [Online] Available at: https://link.springer.com/article/10.1007/s11192-017-2449-0
+
+
 
 
 
