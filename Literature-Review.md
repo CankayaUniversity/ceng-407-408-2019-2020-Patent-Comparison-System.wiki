@@ -1,7 +1,7 @@
 * Abstract
 * Introduction
 * How to Get a Patent ?
- * Process
+ ** Process
  * Fees
 * Patent Searching
  * Espacenet
