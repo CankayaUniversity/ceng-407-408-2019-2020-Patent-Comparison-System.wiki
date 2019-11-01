@@ -1,19 +1,19 @@
 * [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#abstract) 
 * [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#introduction)
 * [How to Get a Patent ?](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#how-to-get-a-patent-)
-*  [Process](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#processes)
- * [Fees](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#fees)
+  *  Process
+  *  Fees
 * [Patent Searching](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#patent-searching)
- * [Espacenet](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#espacenet)
- * [CIPO](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#cipo)
- * [Google Patents](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#google-patents)
- * [Free Patents Online](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#free-patents-online)
+  *  Espacenet
+  *  CIPO
+  *  Google Patents
+  *  Free Patents Online
 * [Mapping Patent Classifications](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#mapping-patent-classifications)
  * [Methods](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#methods)
- * [Data](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#data)
- * [Distance Measures](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#distance-measures)
- * [Clustering](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#clustering)
- * [Portfolios](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#portfolios)
+   *  Data
+   *  Distance Measures
+   *  Clustering
+   *  Portfolios
 * [REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Literature-Review/_edit#references)
 
 #                      REVIEW OF PATENT PUBLISHING PROCESSES AND PATENT COMPARISON
@@ -35,7 +35,7 @@ TPE has 45 patent classes. The purpose of our project is to find out which paten
 
 In order to answer the question of how to obtain a patent, it is necessary to understand the steps that make up the process. The basis of the patenting process consists of paying fees to the official institutions, writing technical specifications and filling the application forms and forwarding them to the relevant official institutions and responding to the letters and examination reports coming from the official institutions.
 
-## Processes
+### Processes
 
 *	MAKE AN APPLICATION
 *	RESEARCH REQUEST
@@ -43,7 +43,7 @@ In order to answer the question of how to obtain a patent, it is necessary to un
 *	MAKING THE SECOND REVIEW REQUEST
 *	MAKING THE THIRD REVIEW REQUEST
 
-## Fees
+### Fees
 
 *	Application fee: 45 TL
 *	Research fee: 590 TL
@@ -54,14 +54,14 @@ In order to answer the question of how to obtain a patent, it is necessary to un
 
 There are many sites that make patent comparisons available to everyone abroad. Most of these sites allow patents published in different countries to search with selected phrases.
 
-## Espacenet
-Espacenet is the patent database from the European Patent Office (EPO). This source is the largest free patent database available with more than 90 million patents from more than 80 countries. You can download full text of entire patents. Espacenet also works with Google Translate to help translate information to and from multiple languages.
+### Espacenet
+Espacenet is the patent database from the European Patent Office (EPO). This source is the largest free patent database available with more than 90 million patents from more than 80 countries. You can download full text of entire patents.  Espacenet also works with Google Translate to help translate information to and from multiple languages.
 Branches of Espacenet include:
 
 * LATIPAT: for Latin America, Spain, and Portugal
 * Dutch patents from 1912 until the present
 
-## CIPO 
+### CIPO 
 The Canadian Intellectual Property Office (CIPO) oversees the Canadian patent database. Here you can search through 148 years of patents in English or French. You can search by using a:
 *	keyword
 *	patent document number
@@ -69,11 +69,11 @@ The Canadian Intellectual Property Office (CIPO) oversees the Canadian patent 
 Branches of the CIPO include:
 * Canadian Patent Register: focusing on human and veterinary drugs
 
-## Google Patents
+### Google Patents
 Google Patents lets you search more than 10 million granted patents and more than 4 million patent applications from around the world for free. This search includes the entire collection from the USPTO, EPO, and WIPO. Google translates the patents into English.
 You can search by patent number or keyword. Along with Google Patents, you can also use Google to download the entire USPTO patent database. You'll need a fast internet connection and large hard drive due to the millions of stored records in this database.
 
-## Free Patents Online
+### Free Patents Online
 Sign up for an account at Free Patents Online and get access to:
 *	U.S. patents and applications
 *	European patents
@@ -87,9 +87,9 @@ This article describes the Cooperative Patent Classifications (CPC), classificat
 
 ## Methods
 There are multiple methods for patent classification. These are data, distance measures, clustering and portfolios. I will briefly explain these methods.
-## Data
+### Data
 On January 11, 2017, patent data was collected from USPTO and Patents View3. The data set contains 5,175,268 utility patents. Each patent is classified in one or more CPC classes. in this way we can classify data sets from the past to the present.
-## Distance Measures
+### Distance Measures
 The 5M+ patents cite 7,203,533 patents. First, in article constructed a 2-mode matrix of the 654 classes. This matrix was then used for computing the symmetrical 1-mode matrices of 654 * 654 Jaccard and cosine values, respectively. 
 Equations (1) and (2) provide the formulas for calculating Jaccard and cosine similarity between two random variables.
 
@@ -98,11 +98,11 @@ Equations (1) and (2) provide the formulas for calculating Jaccard and cosine si
 The Jaccard matrix is based on counting the cited patents as binary whereas numerical values can be used for computing cosine values: a patent can be cited more than once in a CPC-class of citing patents.
 The cosine can be considered as a proximity measure in the vector space and (1 − cosine) thus provides a distance measure.
 
-## Clustering
+### Clustering
 Both the Jaccard and the cosine matrices were decomposed using the routine decomp.exe . classification is made through top-down hierarchical clustering. Jaccard and cosine values generated on the basis of the 2-mode matrix of patents versus classes can be very small since these matrices are sparse. During the decomposition, for example, VOSviewer saves files with fewer decimals than the cosine values so that these values are rounded to zero. This inflates the modularity and generates small clusters.
 In order to avoid this effect, we multiplied all values by 1000. For the global map, this makes no difference in the case of cosine values and hardly any difference for a map based on Jaccard values; but the larger values improve the decomposition because the additional zeros otherwise increase the number of small clusters. However, the larger values can no longer be used for the distance measurement because they can be larger than one. For this reason, we use the cosine between aggregated citations among classes as the proximity measure in the routines about portfolio management.
 
-## Portfolios
+### Portfolios
 Overlays on maps can be used for portfolio management by science-policy makers and R&D management. We add to the portfolio mapping, the option of a “difference map” so that one can visually compare two portfolios in a single map, indicated with two different colors. Using the routine one can first retrieve a specific patent set using any search string valid in the USPTO search interface. The routine then generates a file vos.txt that can be read by VOSviewer and generate overlays. In order to facilitate comparisons among sets a column variable is added to a file matrix.dbf for each run. 
 This file can be read into programs such as SPSS for statistical analysis.The routine CPC.exe first asks for a name of the sample that is used to label the column and row variables added. The routine is technically similar to the one defined in Kogler et al for IPC classes, but based on the improved map using CPC-4.  The routine CPC2.exe asks for two sets of downloaded patents in order to generate a difference map. Difference maps can be used for comparing portfolios of different units of analysis.
 
