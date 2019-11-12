@@ -1,6 +1,6 @@
 # Software Requirements Specification
 
-## 1. INTRODUCTION
+## 1. INTRODUCTION 
 
 1.1 Purpose
 
