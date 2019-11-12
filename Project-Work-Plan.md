@@ -6,8 +6,8 @@
 - [x] Opening a Github account and Creating a Project Group
 - [x] Meeting with Our Supervisor and Planning the Operation of the Project
 - [x] Project Work Plan (Will be preparedas Github wiki page)
-- [ ] Research and Collection of Information for Literature Review Document
-- [ ] Literature Review Document Submission
+- [X] Research and Collection of Information for Literature Review Document
+- [X] Literature Review Document Submission
 - [ ] SRS (Software Requirements Specification)
 - [ ] Project WebPage Design
 - [ ] SDD (Software Design Description)
