@@ -8,6 +8,7 @@
 - [x] Project Work Plan (Will be preparedas Github wiki page)
 - [X] Research and Collection of Information for Literature Review Document
 - [X] Literature Review Document Submission
+- [X] Research and Collection of Information for Software Requirements Specification 
 - [ ] SRS (Software Requirements Specification)
 - [ ] Project WebPage Design
 - [ ] SDD (Software Design Description)
