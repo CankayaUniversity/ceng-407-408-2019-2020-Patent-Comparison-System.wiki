@@ -60,4 +60,9 @@
 
 ## 4. REFERENCES
 
+# Purpose 
+
+The purpose of this document is to provide information and details about the project to be conducted on patent comparison. Patent comparison will be developed in our project to find similarities of different products with multiple features and to prevent the repeated use of the same names.The most important goal here is that companies will be able to follow up on their own without having to pay extra fees for patent follow-up.
+
+
 
