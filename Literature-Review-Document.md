@@ -22,24 +22,27 @@
 
 ## Abstract
 
-This thesis will increase the quality of patent search strategies in terms of time and scope in the researches carried out in Turkish Patent Institute.It will also discuss the benefits and requirements of the patent benchmarking system according to the scarce content and class on the market.In this essay, we investigate the extensive Patent Comparison literature to evaluate how this field is technologically examined. We present an analysis of the areas covered by the work and then identified five sample articles. It concludes with a full bibliography containing brief summaries of each article.
+In this project, it is aimed to increase the quality of the patent search process in terms of time and scope in the researches conducted in Turkish Patent Institute. This project also aims to demonstrate the limited comparison features of existing patent comparison systems and to develop an alternative, more advanced patent comparison system. In this review, we investigate the extensive Patent Comparison literature to see how this field is used technologically. In this article, we present an analysis of the areas covered by the project and then identify five sample articles.
 
 ## Introduction
 
-The invention is defined as the solution of a technical problem in industry. The most convenient way for an individual to benefit from the invention is to provide patent protection for the invention. The transformation of an invention into a patent, in other words, the registration of a patent as a result of the process, begins with the application of the inventor to a patent office. invention patent applications have often engaged in Turkey in the Turkish Patent Institute. The steps of turning an invention into a patent are shown in figure 1.
+The invention is defined as the solution of a technical problem in the art. The most convenient way for an individual to benefit from the invention is to provide patent protection for the invention. The transformation of an invention into a patent (registration as a patent) is the result of the process that begins when the inventor applies to a patent office. The inventors have in Turkey, the Turkish Patent Institute is making the patent application. The steps of turning an invention into a patent are shown in Figure 1.
+
 
  ![image](https://user-images.githubusercontent.com/48414530/68037873-c4b7e680-fcd9-11e9-8054-6282d455a818.png)
 
-TPE has 45 patent classes. The purpose of our project is to find out which patent belongs to which class and then examine if there is another patent in that class with the same content. First of all, the process we do in the data warehouse is to reveal the relationships in the internal structure of the data, to find the clusters and the structures of the clusters and to make various predictions based on the existing data. In short, the internal structure of data is to solve.Clustering is just one example. In this way, we will have the chance to distinguish the most similar patents of the same class and it will be an important detail for us since the new patent is constantly published. In considering this criteria and in the light of the articles we have summarized below, we will make our project.[4]
+TPE has 45 patent classes. The purpose of our project is to find out which patent belongs to which class and then examine if there is another patent in that class with the same content. To do this, the process that we do in the data is to examine the internal structure of the data, find the classifications and the structures of the classes, and make various predictions based on the existing data. It can be used in multiple different methods for the classification process. Clustering is an example of this process. In this way, we will have the opportunity to distinguish the most similar patents in the same class and the most similar. Taking these steps into consideration, we will make our project inspired by the articles summarized below [4].
+
 
 
 ## How to Get a Patent ?
 
-In order to answer the question of how to obtain a patent, it is necessary to understand the steps that constitute the process.The formal institutions of the process of obtaining a patent to pay fees and fill in application forms and writing technical specifications and official official institutions institutions and review relevant articles from convey to it is to respond to the report.We can examine the process of obtaining patents in 3 main titles.These are financial, technical and bureaucratic.
+In order to answer the question of how to obtain a patent, it is necessary to understand the steps that constitute the process. The formal institutions of the process of obtaining a patent to pay fees and fill in application forms and writing technical specifications and official institutions and review relevant articles from conveying to it is to respond to the report. We can examine the process of obtaining patents in 3 main titles. These are financial, technical and bureaucratic.
 
 ### What should be done before Application?
 
-First, an expert patent attorney does preliminary research on the product, which is claimed to be an invention. If the preliminary research assistant decides it is an invention, he or she receives detailed documentation and pictures of the product. The patent attorney duly writes the patent description and sends it to the inventor for examination.The inventor makes suggestions on this description	 or makes necessary corrections/additions	/subtractions/modifications and sends them to the patent attorney.After the patent description is completed with the inventor.	
+First, an expert patent attorney does preliminary research on the product, which is claimed to be an invention. If the preliminary research assistant decides it is an invention, he or she receives detailed documentation and pictures of the product. The patent attorney duly writes the patent description and sends it to the inventor for examination. The inventor makes suggestions on this description	 or makes necessary corrections/additions	/subtractions/modifications and sends them to the patent attorney. After the patent description is completed with the inventor.	
+
 
 ### Processes
 
@@ -59,7 +62,8 @@ First, an expert patent attorney does preliminary research on the product, which
 
 ## Patent Searching
 
-Many sites make patent comparisons available to everyone abroad. Most of these sites allow patents published in different countries to search with selected phrases. 
+There are a lot of sites available for patent comparison. These search algorithms allow you to search through patents using specific phrases , keywords, patent number, etc.
+
 
 ### USPTO Patent Database
 
@@ -86,6 +90,7 @@ You can search by from 1976 until the present:
 
 The official database of the European Patent Office (EPO). This is the largest free patent database with more than 90 million patents. You can download the full-text part of patents. [6]
 
+
 ### CIPO 
 
 The Canadian Intellectual Property Office (CIPO) oversees the Canadian patent database. Here you can search for patents obtained since the 1870s in French or English. You can search for patents using the following:
@@ -102,6 +107,7 @@ Branches of the CIPO include:
 
 This search includes the entire data set in the USPTO, EPO, and WIPO. Google translates the patents into English. Like CIPO, you can search by patent number or keyword. [6]
 
+
 ### Free Patents Online
 
 Sign up for an account at Free Patents Online and get access to:
@@ -111,7 +117,8 @@ Sign up for an account at Free Patents Online and get access to:
 *	WIPO documents
 
 The quick search is only for U.S. patents, but the advanced search includes foreign patents. You can save and download the patents you find.[6]
-In Turkey, the situation is somewhat different. No patent search application will be held in Turkey. In the comparison system provided by TPE to users on its site, it is possible to search the published patents according to many different criteria (the title of the invention, applicant, IPC class…). However, these applications are only used in Turkey and abroad both patents rank according to the determined keyword. There is no application for finding a patent similarity rate that anyone can use.
+These search algorithms allow you to search through patents using specific phrases. In the comparison system provided by TPE to users on its site, it is possible to search the published patents according to many different criteria (the title of the invention, applicant, IPC class…). There is no algorithm to find an existing patent similarity rate.
+
 
 ## Mapping Patent Classifications
 
