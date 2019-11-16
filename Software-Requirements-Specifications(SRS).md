@@ -42,7 +42,9 @@
 
 3.2.3. Comparison Mode Use Case
 
-### 3.3 Performance Requirement
+### 3.3 Nonfunctional Requirement 
+
+3.3.1 Performance Requirement
 
 ### 3.4 Software System attributes
 
