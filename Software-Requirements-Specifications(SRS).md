@@ -58,7 +58,7 @@
 
 3.4.5. Scalability
 
-### 3.5 Safety Requirement
+
 
 ## 4. REFERENCES
 
