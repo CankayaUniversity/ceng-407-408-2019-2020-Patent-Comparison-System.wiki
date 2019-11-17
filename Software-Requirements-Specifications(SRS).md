@@ -96,6 +96,15 @@ Diagram:
 We will develop a web-based software interface during the testing phase of this project.
 
 
+## Performance
+
+* Patent name search should be quick.
+* The user should not be able to obtain patent names previously obtained.
+* The data should be classified well in the database.
+* 
+
+
+
 ## 3.3 Nonfunctional Requirement 
 
 
