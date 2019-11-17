@@ -56,8 +56,6 @@
 
 3.4.5. Scalability
 
-
-
 ## 4. REFERENCES
 
 # Software Requirements Specification
@@ -84,7 +82,7 @@ The purpose of this document is to provide information and details about the pro
 
 ### Registration
 
-#REQUIREMENTS SPECIFICATION
+# REQUIREMENTS SPECIFICATION
 
 ## External Interface Requirements
 
