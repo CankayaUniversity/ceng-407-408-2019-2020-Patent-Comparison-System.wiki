@@ -74,9 +74,37 @@ The purpose of this document is to provide information and details about the pro
 
 ## Overview of the Document
 
+# OVERALL DESCRIPTION
 
+## Product Perspective
 
-## Comparison Mode Use Case
+### Development Methodology
+
+## Patent Characteristic
+
+### Registration
+
+#REQUIREMENTS SPECIFICATION
+
+## External Interface Requirements
+
+# User interfaces
+
+# Hardware interfaces
+
+# Software interfaces
+
+We will develop a web-based software interface during the testing phase of this project.
+
+# Communications interfaces
+
+## Functional Requirements
+
+# Profile Management Use Case
+
+# Options Menu Use Case for Setting
+
+# Comparison Mode Use Case
 
 Use Case:
 
@@ -91,19 +119,35 @@ Diagram:
 ![image](https://user-images.githubusercontent.com/48414530/69009071-f7f9a700-0962-11ea-897e-0109e7d08072.png)
 
 
-## Software Interface
+## Nonfunctional Requirement 
 
-We will develop a web-based software interface during the testing phase of this project.
+# Performance Requirement
 
+## Software System attributes
 
-## Performance
+# Portability
+
+# Performance
 
 * Patent name search should be fast.
 * The user should not be able to obtain patent names previously obtained.
 * The data should be classified well in the database.
 
+# Usability
 
-## 3.3 Nonfunctional Requirement 
+# Adaptability
+
+# Scalability
+
+## REFERENCES
+
+
+
+
+
+
+
+
 
 
 
