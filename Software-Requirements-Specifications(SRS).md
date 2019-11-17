@@ -86,23 +86,23 @@ The purpose of this document is to provide information and details about the pro
 
 ## External Interface Requirements
 
-# User interfaces
+### User interfaces
 
-# Hardware interfaces
+### Hardware interfaces
 
-# Software interfaces
+### Software interfaces
 
 We will develop a web-based software interface during the testing phase of this project.
 
-# Communications interfaces
+### Communications interfaces
 
 ## Functional Requirements
 
-# Profile Management Use Case
+### Profile Management Use Case
 
-# Options Menu Use Case for Setting
+### Options Menu Use Case for Setting
 
-# Comparison Mode Use Case
+### Comparison Mode Use Case
 
 Use Case:
 
@@ -119,25 +119,25 @@ Diagram:
 
 ## Nonfunctional Requirement 
 
-# Performance Requirement
+### Performance Requirement
 
-## Software System attributes
+## Software System Attributes
 
-# Portability
+### Portability
 
-# Performance
+### Performance
 
 * Patent name search should be fast.
 * The user should not be able to obtain patent names previously obtained.
 * The data should be classified well in the database.
 
-# Usability
+### Usability
 
-# Adaptability
+### Adaptability
 
-# Scalability
+### Scalability
 
-## REFERENCES
+# REFERENCES
 
 
 
