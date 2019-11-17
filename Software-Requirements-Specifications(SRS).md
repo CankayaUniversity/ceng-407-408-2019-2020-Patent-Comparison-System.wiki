@@ -1,5 +1,3 @@
-# Software Requirements Specification
-
 ## 1. INTRODUCTION 
 
 1.1 Purpose
@@ -62,21 +60,23 @@
 
 ## 4. REFERENCES
 
-# Purpose 
+# Software Requirements Specification
+
+## Purpose 
 
 The purpose of this document is to provide information and details about the project to be conducted on patent comparison. Patent comparison will be developed in our project to find similarities of different products with multiple features and to prevent the repeated use of the same names.The most important goal here is that companies will be able to follow up on their own without having to pay extra fees for patent follow-up.
 
-# Scope of Project
+## Scope of Project
 
-# Glossary
+## Glossary
 
-# References
+## References
 
-# Overview of the Document
+## Overview of the Document
 
 
 
-# Comparison Mode Use Case
+## Comparison Mode Use Case
 
 Use Case:
 
@@ -88,7 +88,7 @@ Use Case:
 
 ![image](https://user-images.githubusercontent.com/48414530/69008978-ba484e80-0961-11ea-9a90-9a2b1aa2e651.png)
 
-### 3.3 Nonfunctional Requirement 
+## 3.3 Nonfunctional Requirement 
 
 
 
