@@ -98,11 +98,9 @@ We will develop a web-based software interface during the testing phase of this 
 
 ## Performance
 
-* Patent name search should be quick.
+* Patent name search should be fast.
 * The user should not be able to obtain patent names previously obtained.
 * The data should be classified well in the database.
-* 
-
 
 
 ## 3.3 Nonfunctional Requirement 
