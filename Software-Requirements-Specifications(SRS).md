@@ -86,7 +86,7 @@ Use Case:
 * Search Database
 * Search Result 
 
-![image](https://user-images.githubusercontent.com/48414530/69009043-7a359b80-0962-11ea-95eb-c1363e13c705.png)
+![image](https://user-images.githubusercontent.com/48414530/69009071-f7f9a700-0962-11ea-897e-0109e7d08072.png)
 
 ## 3.3 Nonfunctional Requirement 
 
