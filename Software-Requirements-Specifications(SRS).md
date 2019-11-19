@@ -66,6 +66,8 @@ The purpose of this document is to provide information and details about the pro
 
 ## Scope of Project
 
+Most people do not have enough information about the patent process. In addition, even if you know the process patent may not know whether he will accept of what's patents. Patent benchmarking programs, which are currently available, do not conduct content analysis. Our aim is to classify patents according to their titles and contents. According to the results, we will find the similarity rates of patents of the same class. In our project, we aim to programming with Java or Python. Our first job after our data set provided by our company will handle this data to the database. In doing so, we will explore many classification and clustering algorithms. Thanks to the structure we have established, we aim to carry out our transactions quickly and accurately.
+
 ## Glossary
 
 ## References
@@ -78,6 +80,8 @@ Year: 2012 | Conference Paper | Publisher: IEEE
 D. Kukolj ; Z. Tekic ; Lj. Nikolic ; Z. Panjkov ; M. Pokric ; M. Drazic ; M. Vitas ; D. Nemet "Comparison of Algorithms for Patent Documents Clusterization ", 2012 Proceedings of the 35th International Convention MIPRO,2012.
 
 ## Overview of the Document
+
+The second part of the document describes functionalities of the Patent Comparision System.Since we use a large data set in this project, we decided to choose a NoSQL database. NoSQL databases use a variety of data models to access and manage data, including documents, charts, key-values, in-memory, and search. Such databases are, specially optimized for applications requiring large data volumes, low latency, and flexible data models. We decided that we need an e dedicated server to store the our data set. Java and python will be used as software languages. We are continuing our research on software language.
 
 # OVERALL DESCRIPTION
 
