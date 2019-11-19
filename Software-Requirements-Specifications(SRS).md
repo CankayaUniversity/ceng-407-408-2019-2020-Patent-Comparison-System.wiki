@@ -70,6 +70,13 @@ The purpose of this document is to provide information and details about the pro
 
 ## References
 
+Comparison of algorithms for patent documents clusterization
+D. Kukolj ; Z. Tekic ; Lj. Nikolic ; Z. Panjkov ; M. Pokric ; M. Drazic ; M. Vitas ; D. Nemet
+2012 Proceedings of the 35th International Convention MIPRO
+Year: 2012 | Conference Paper | Publisher: IEEE
+
+D. Kukolj ; Z. Tekic ; Lj. Nikolic ; Z. Panjkov ; M. Pokric ; M. Drazic ; M. Vitas ; D. Nemet "Comparison of Algorithms for Patent Documents Clusterization ", 2012 Proceedings of the 35th International Convention MIPRO,2012.
+
 ## Overview of the Document
 
 # OVERALL DESCRIPTION
@@ -96,11 +103,24 @@ We will develop a web-based software interface during the testing phase of this 
 
 ### Communications interfaces
 
+There are no external communications interface requirements.
+
 ## Functional Requirements
 
 ### Profile Management Use Case
 
 ### Options Menu Use Case for Setting
+
+Use Case:
+
+* Patent Name
+* Sector of Patent
+* Patent Class
+* Registered
+* Reference Phase
+* Unpiblished
+* Search
+
 
 ### Comparison Mode Use Case
 
@@ -133,9 +153,13 @@ Diagram:
 
 ### Usability
 
+If the participant does not fill the places that need to be filled, he / she will receive an error message.
+
 ### Adaptability
 
 ### Scalability
+
+Many participant uses the system at a time, there is scalability requirement.
 
 # REFERENCES
 
