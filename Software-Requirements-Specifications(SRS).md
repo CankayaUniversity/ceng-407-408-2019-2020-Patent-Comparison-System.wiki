@@ -121,6 +121,9 @@ Use Case:
 * Unpiblished
 * Search
 
+Diagram: 
+
+![image](https://user-images.githubusercontent.com/48414530/69176296-8c583b00-0b16-11ea-9443-c75d70a1e77b.png)
 
 ### Comparison Mode Use Case
 
