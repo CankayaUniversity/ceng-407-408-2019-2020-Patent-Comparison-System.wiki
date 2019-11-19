@@ -70,6 +70,8 @@ Most people do not have enough information about the patent process. In addition
 
 ## Glossary
 
+A patent for an inventions is granted by government to the inventor, giving the inventor the right to stop others, for a Limited period, from making, using or selling the invention without their permission.
+
 ## References
 
 Comparison of algorithms for patent documents clusterization
@@ -147,6 +149,8 @@ Diagram:
 ## Nonfunctional Requirement 
 
 ### Performance Requirement
+
+The large size of our data set will significantly delay the user finding patent similarity rate. So we're going to need a quick search algorithm in this project. In order to give the user similarity rate in a short time, we need a quick search algorithm in this Project.
 
 ## Software System Attributes
 
