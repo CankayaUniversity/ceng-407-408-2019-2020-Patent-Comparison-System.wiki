@@ -13,7 +13,6 @@
 ### 2.2 Architecture Design of Simulation
 ### 2.2.1 Profile Management
 ### 2.2.2 Options Menu
-### 2.2.3 Battlefield Mode
 ### 2.3 Activity Diagram 
 
 ## 3. USE CASE REALIZATIONS
