@@ -9,8 +9,8 @@
 - [X] Research and Collection of Information for Literature Review Document
 - [X] Literature Review Document Submission
 - [X] Research and Collection of Information for Software Requirements Specification 
-- [ ] SRS (Software Requirements Specification)
-- [ ] Project WebPage Design
+- [X] SRS (Software Requirements Specification)
+- [X] Project WebPage Design
 - [ ] SDD (Software Design Description)
 - [ ] Research on Similar Project
 - [ ] Comparison on Similar Project
