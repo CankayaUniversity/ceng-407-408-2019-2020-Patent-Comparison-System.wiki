@@ -66,7 +66,8 @@ The purpose of this document is to provide information and details about the pro
 
 ## Scope of Project
 
-Most people do not have enough information about the patent process. In addition, even if you know the process patent may not know whether he will accept of what's patents. Patent benchmarking programs, which are currently available, do not conduct content analysis. Our aim is to classify patents according to their titles and contents. According to the results, we will find the similarity rates of patents of the same class. In our project, we aim to programming with Java or Python. Our first job after our data set provided by our company will handle this data to the database. In doing so, we will explore many classification and clustering algorithms. Thanks to the structure we have established, we aim to carry out our transactions quickly and accurately.
+Currently the patent comparison programs is to do content analysis. Our goal is to make the patent classification based on the title and content. Patent comparison relates to comparing a patented product to a product intended to be produced. Patent Analysis and Comparison is indispensable for preventing the negative material - spiritual consequences that may be encountered later and for correct R & D structuring. In our project, we aim to program with Java or Python. Once our data set is provided by our company, our first job will be to process this data into the database. In doing so, we will explore several classification and clustering algorithms. If we want to give a few examples; k-means, Bayes Classifier ex. Thanks to the structure we have established, we aim to carry out our transactions quickly and accurately.
+
 
 ## Glossary
 
@@ -74,12 +75,13 @@ A patent for an inventions is granted by government to the inventor, giving the 
 
 ## References
 
-Comparison of algorithms for patent documents clusterization
-D. Kukolj ; Z. Tekic ; Lj. Nikolic ; Z. Panjkov ; M. Pokric ; M. Drazic ; M. Vitas ; D. Nemet
-2012 Proceedings of the 35th International Convention MIPRO
-Year: 2012 | Conference Paper | Publisher: IEEE
-
 D. Kukolj ; Z. Tekic ; Lj. Nikolic ; Z. Panjkov ; M. Pokric ; M. Drazic ; M. Vitas ; D. Nemet "Comparison of Algorithms for Patent Documents Clusterization ", 2012 Proceedings of the 35th International Convention MIPRO,2012.
+
+Loet Leydesdorff; Dieter Franz KoglerBowen Yan "Mapping patent classifications: portfolio and statistical analysis, and the comparison of strengths and weaknesses", September 2017.
+
+Wang Chong-feng "The quality difference analysis between environmental patents and non-environmental patents in China", 2011 International Conference on Management Science & Engineering 18th Annual Conference Proceedings.
+
+Yueli Tang ; Shengwei Hu "Comparison of micro auto patents between China an foreign company based on Patent Map", 2011 International Conference on Business Management and Electronic Information.
 
 ## Overview of the Document
 
@@ -91,15 +93,40 @@ The second part of the document describes functionalities of the Patent Comparis
 
 ### Development Methodology
 
+Successful projects are managed well.Therefore, it is very important that we choose the methodology that will work best in our project.While developing the project, we have decided to use Scrum which is an agile software development methodology. Scrum; is one of the project management methodologies and it is used to manage complex software processes. In performing this management, it split the whole and follows a method based on repetition. It provides that the target is achieved through regular feedback and planning. It has a structure that is flexible for needs and open to innovations. Communication and teamwork are very important.
+The one most advantage of scrum is that reviewing each sprint before moving to another that testing is conducted throughout the process, so permits teams to change the scope of the project at whatever point.
+
+
 ## Patent Characteristic
 
 ### Registration
+
+We will use the database in the registration system of this project. We will create a database with the data sets. In order to search the system, we need to categorize the data in the database. This way, we will be able to easily access the data in our registration system and compare the similarity rate.
 
 # REQUIREMENTS SPECIFICATION
 
 ## External Interface Requirements
 
 ### User interfaces
+
+Our software will be able to work actively on all web-based platforms.
+What you can do in the user interface:
+
+* Register to the system,
+* Login to the system,
+* Search for patents,
+* Update Patent database,
+* Create Patent report,
+* Create Simple Patent report(for Non-members)
+
+Unlike the user, the administrator will be able to make the features listed below.
+
+* Test and train the system,
+* Can comment on files uploaded by the user,
+* Add data to database,
+* Will be able to access the information uploaded by the user,
+* Can data statistics in uploaded files 
+
 
 ### Hardware interfaces
 
@@ -115,31 +142,27 @@ There are no external communications interface requirements.
 
 ### Profile Management Use Case
 
-### Options Menu Use Case for Setting
-
 Use Case:
+* Register
+* Login
+* Sign Up
+* Validation
+* Exit
 
-* Patent Name
-* Sector of Patent
-* Patent Class
-* Registered
-* Reference Phase
-* Unpiblished
-* Search
+Diagram:
 
-Diagram: 
 
-![image](https://user-images.githubusercontent.com/48414530/69176296-8c583b00-0b16-11ea-9443-c75d70a1e77b.png)
 
 ### Comparison Mode Use Case
 
 Use Case:
 
-* Login The System
+* Login 
 * Enter Patent Name
-* Select Patent Class
-* Search Database
-* Search Result 
+* Search Patent 
+* Create Patent Report 
+* Create Simple Patent Report 
+
 
 Diagram:
 
