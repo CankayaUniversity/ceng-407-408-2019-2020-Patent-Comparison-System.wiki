@@ -197,6 +197,9 @@ Many participant uses the system at a time, there is scalability requirement.
 
 # REFERENCES
 
+https://medium.com/@secilcor/scrum-nedi%CC%87r-6a4326951dd8(Development Meth.)
+https://www.synopsys.com/blogs/software-security/top-4-software-development-methodologies/(Development Meth.)
+
 
 
 
