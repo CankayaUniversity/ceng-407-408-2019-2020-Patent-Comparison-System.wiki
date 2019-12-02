@@ -163,11 +163,11 @@ Use Case:
 * Create Patent Report 
 * Create Simple Patent Report 
 
-
 Diagram:
 
-![image](https://user-images.githubusercontent.com/48414530/69009071-f7f9a700-0962-11ea-897e-0109e7d08072.png)
+![image](https://user-images.githubusercontent.com/48414530/69949058-cdcaec00-1501-11ea-8ebf-5d876c19dad6.png)
 
+Figure 3.2.3
 
 ## Nonfunctional Requirement 
 
