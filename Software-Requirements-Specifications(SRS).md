@@ -36,9 +36,7 @@
 
 3.2.1. Profile Management Use Case
 
-3.2.2. Options Menu Use Case for Setting
-
-3.2.3. Comparison Mode Use Case
+3.2.2. Comparison Mode Use Case
 
 ### 3.3 Nonfunctional Requirement 
 
@@ -151,7 +149,9 @@ Use Case:
 
 Diagram:
 
+![image](https://user-images.githubusercontent.com/48414530/69949809-40889700-1503-11ea-8670-0c8bc38f9589.png)
 
+Figure 3.2.1
 
 ### Comparison Mode Use Case
 
@@ -167,7 +167,7 @@ Diagram:
 
 ![image](https://user-images.githubusercontent.com/48414530/69949058-cdcaec00-1501-11ea-8ebf-5d876c19dad6.png)
 
-Figure 3.2.3
+Figure 3.2.2
 
 ## Nonfunctional Requirement 
 
