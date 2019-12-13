@@ -199,9 +199,10 @@ Figure 6 Login/Register
 
 The user has 2 options to use the application. You can become a member or continue as a guest. Members have more privileges than guest users.
 
-
+![image](https://user-images.githubusercontent.com/48414530/70804826-82012800-1dc8-11ea-88de-8a3db1c8b428.png)
 
 Figure 7  Create Report Patent Page Design
+
 In this section, we will see the similarity rates of the patents we have compared. At the same time, the system will report to the user about similarities.
 
 
