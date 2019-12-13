@@ -178,9 +178,13 @@ Main Menu is a start page, participant can register, login, display the informat
 Environment Design is responsible for managing environment which the user interacts with objects.
 
 ## 4. ENVIRONMENT 
+
 ### 4.1 Modelling Environment
 
+![image](https://user-images.githubusercontent.com/48414530/70804528-c93ae900-1dc7-11ea-9009-bf6c7402588a.png)
+
 Figure 4 Home page
+
 We have chosen to include titles on the homepage that may be useful to inform the user about the patent.The button at the bottom of the page directs the user to the page for patent comparison
 
 Figure 5 Menu Design
