@@ -187,7 +187,10 @@ Figure 4 Home page
 
 We have chosen to include titles on the homepage that may be useful to inform the user about the patent.The button at the bottom of the page directs the user to the page for patent comparison
 
+![image](https://user-images.githubusercontent.com/48414530/70804708-30589d80-1dc8-11ea-8749-b102683ba8f5.png)
+
 Figure 5 Menu Design
+
 We wanted to show Search Patent, Create Report Patent and Register / Login pages as the main features of our program in the menu bar. We also chose to include a page that describes the patent process and links that may be useful.
 
                                                                 Figure 6 Login/Register
