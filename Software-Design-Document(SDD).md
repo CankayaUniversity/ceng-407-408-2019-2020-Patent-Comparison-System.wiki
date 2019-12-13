@@ -3,17 +3,19 @@
 ## 1. INTRODUCTION
 ### 1.1 Purpose
 ### 1.2 Scope 
-### 1.3 Glossary 
-### 1.4 Overview of Document
-### 1.5 Motivation
+### 1.3 Overview of Document
+### 1.4 Motivation
+### 1.5 Design Approach
+### 1.5.1 Scrum Board with Tasks
 
-## 2. ARCHITECTURE DESIGN
-### 2.1 Simulation Design Approach 
-### 2.1.1 Class Diagram 
-### 2.2 Architecture Design of Simulation
-### 2.2.1 Profile Management
-### 2.2.2 Options Menu
+
+### 2. ARCHITECTURE DESIGN
+### 2.1 Architecture Design 
+### 2.1.1 Profile Management
+### 2.1.2 Options Menu
+### 2.2 Class Diagram
 ### 2.3 Activity Diagram 
+### 2.4 Database Diagram
 
 ## 3. USE CASE REALIZATIONS
 ### 3.1 Brief Description of Figure 
@@ -29,7 +31,9 @@
 
 
 # Software Design Document (SDD) 
+
 ## 1. INTRODUCTION
+
 ### 1.1 Purpose
 
 The purpose of this Software Design Document, "a program capable of Contents Benchmarking Benchmarking Patent" is entitled to provide the details of the project. Target audience, people who want to own and have all invention. The system will create opportunities to compare Patent contents. The program will serve to show us the similarity rate is another patent of the patent.The aim of the Patent Comparison System project is to design the “Content Comparative Patent System için to find the similarities of the contents, both innovative and different from other comparison programs, taking into account the currently used Patent comparison programs.The system will operate in two main modes. The first is “User” mode and the other is “Guest” mode. In User mode, the user will be able to compare the patent he / she wants to compare in detail and see the similarity ratio. It can also generate a patent report or search for patents. In Guest mode, the user will be able to perform limited operations on the system without being a member. In order to provide a better comprehension, this SDD includes various diagrams such as UML diagram of the project, activity diagram and block diagram.
