@@ -75,8 +75,10 @@ Software Development Team: Shares requirements details, requested and obtained d
 Scrum Manager: The person who acts as a bridge between Software Development Team and Product Owner. It is concerned with keeping the product at a certain standard level, dealing with negative situations that may occur during the scrum process, and removing obstacles to the team. Works with the Software Development Team but is not subject to the team.
 During the meetings, the desired product is developed within the framework of the project. Figure 1 represents four sprints of the project. The product functions specified during the planning period are delivered to Sprint. The Software Development Team's work is shaped according to the Task Board and progresses according to the user requests specified by the Product Owner.[1]
 
-                                                                            Figure 1. Sprints of the Project 
+![image](https://user-images.githubusercontent.com/48414530/70804406-76613180-1dc7-11ea-8c80-514a7ceb6740.png)
+
 ### 1.5.1 Scrum Board with Tasks
+
 This section summarizes our overall responsibilities in this project. It consists of three parts. These; to-do list is a list that briefly summarizes what has been done and what has been done.
 
 ## TO DO
