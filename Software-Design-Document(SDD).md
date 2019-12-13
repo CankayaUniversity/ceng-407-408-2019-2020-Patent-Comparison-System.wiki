@@ -193,7 +193,9 @@ Figure 5 Menu Design
 
 We wanted to show Search Patent, Create Report Patent and Register / Login pages as the main features of our program in the menu bar. We also chose to include a page that describes the patent process and links that may be useful.
 
-                                                                Figure 6 Login/Register
+![image](https://user-images.githubusercontent.com/48414530/70804762-55e5a700-1dc8-11ea-8f47-1555ec4fdb3f.png)
+
+Figure 6 Login/Register
 
 The user has 2 options to use the application. You can become a member or continue as a guest. Members have more privileges than guest users.
 
