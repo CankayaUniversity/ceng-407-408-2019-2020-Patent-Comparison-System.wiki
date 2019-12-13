@@ -158,6 +158,8 @@ Datalarımız gelince ekleme yapacağız.
 
 ## 2.3 Activity Diagram 
 
+![image](https://user-images.githubusercontent.com/48414530/70805352-c3de9e00-1dc9-11ea-9ac7-ac7441e215ec.png)
+
 Figure 2 - Activity diagram
 
 This diagram shows how our program can be used by users. The user can continue with or without a member. The user enters the search for the patent name he wishes to investigate. System searches according to similarity ratio. Then these rates are listed.
