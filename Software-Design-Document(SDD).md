@@ -76,6 +76,7 @@ Scrum Manager: The person who acts as a bridge between Software Development Team
 During the meetings, the desired product is developed within the framework of the project. Figure 1 represents four sprints of the project. The product functions specified during the planning period are delivered to Sprint. The Software Development Team's work is shaped according to the Task Board and progresses according to the user requests specified by the Product Owner.[1]
 
 ![image](https://user-images.githubusercontent.com/48414530/70804406-76613180-1dc7-11ea-8c80-514a7ceb6740.png)
+Figure 1
 
 ### 1.5.1 Scrum Board with Tasks
 
@@ -157,7 +158,8 @@ Datalarımız gelince ekleme yapacağız.
 
 ## 2.3 Activity Diagram 
 
-Figure 3 - Activity diagram
+Figure 2 - Activity diagram
+
 This diagram shows how our program can be used by users. The user can continue with or without a member. The user enters the search for the patent name he wishes to investigate. System searches according to similarity ratio. Then these rates are listed.
 
 ## 2.4 Database Diagram
@@ -183,30 +185,32 @@ Environment Design is responsible for managing environment which the user intera
 
 ![image](https://user-images.githubusercontent.com/48414530/70804528-c93ae900-1dc7-11ea-9009-bf6c7402588a.png)
 
-Figure 4 Home page
+Figure 3 Home page
 
 We have chosen to include titles on the homepage that may be useful to inform the user about the patent.The button at the bottom of the page directs the user to the page for patent comparison
 
 ![image](https://user-images.githubusercontent.com/48414530/70804708-30589d80-1dc8-11ea-8749-b102683ba8f5.png)
 
-Figure 5 Menu Design
+Figure 4 Menu Design
 
 We wanted to show Search Patent, Create Report Patent and Register / Login pages as the main features of our program in the menu bar. We also chose to include a page that describes the patent process and links that may be useful.
 
 ![image](https://user-images.githubusercontent.com/48414530/70804762-55e5a700-1dc8-11ea-8f47-1555ec4fdb3f.png)
 
-Figure 6 Login/Register
+Figure 5 Login/Register
 
 The user has 2 options to use the application. You can become a member or continue as a guest. Members have more privileges than guest users.
 
 ![image](https://user-images.githubusercontent.com/48414530/70804826-82012800-1dc8-11ea-88de-8a3db1c8b428.png)
 
-Figure 7  Create Report Patent Page Design
+Figure 6  Create Report Patent Page Design
 
 In this section, we will see the similarity rates of the patents we have compared. At the same time, the system will report to the user about similarities.
 
+![image](https://user-images.githubusercontent.com/48414530/70804886-a65d0480-1dc8-11ea-9887-e5d46e62a88c.png)
 
-Figure 6 Search Patent Page Design
+Figure 7 Search Patent Page Design
+
 If the user wants to search for a patent, the system starts searching by obtaining the patent number and a few required information from the user. And the patents that match this information are listed.
 
 # 5. REFERENCES
