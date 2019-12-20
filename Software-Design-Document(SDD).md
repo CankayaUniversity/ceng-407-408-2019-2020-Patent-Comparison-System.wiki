@@ -1,7 +1,6 @@
 # Table of Contents
 
-## [1. INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#1-introduction)
-
+## 1. INTRODUCTION
 ### [1.1 Purpose](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document(SDD)#11-purpose-1)
 
 ### [1.2 Scope](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document(SDD)#12-scope-1)
@@ -11,7 +10,8 @@
 ### [1.5.1 Scrum Board with Tasks](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#151-scrum-board-with-tasks-1)
 
 
-## [2. ARCHITECTURE DESIGN](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#2-architecture-design-1)
+## 2. ARCHITECTURE DESIGN
+
 ### [2.1 Architecture Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#21-architecture-design-1)
 ### [2.1.1 Profile Management](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#211-profile-management-1)
 ### [2.1.2 Options Menu](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#212-options-menu-1)
@@ -19,12 +19,14 @@
 ### [2.3 Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#23-activity-diagram-1)
 ### [2.4 Database Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#24-database-diagram-1)
 
-## [3. USE CASE REALIZATIONS](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#3-use-case-realizations-1)
+## 3. USE CASE REALIZATIONS
+
 ### [3.1 Brief Description of Figure](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#31-brief-description-of-figure-1)
 ### [3.1.1 GUI Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#311-gui-design-1)
 ### [3.1.2 Environment Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#312-environment-design-1)
 
-## [4. ENVIRONMENT](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#4-environment-1) 
+## 4. ENVIRONMENT
+
 ### [4.1 Modelling Environment](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#41-modelling-environment-1)
 
 ## [5. REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#5-references-1)
