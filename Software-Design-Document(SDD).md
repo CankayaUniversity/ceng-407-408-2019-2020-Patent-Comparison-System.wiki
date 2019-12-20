@@ -1,7 +1,9 @@
 # Table of Contents
 
 ## 1. INTRODUCTION
-### 1.1 Purpose
+
+### 1.1 Purpose (https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document(SDD)#11-purpose-1)
+
 ### 1.2 Scope 
 ### 1.3 Overview of Document
 ### 1.4 Motivation
