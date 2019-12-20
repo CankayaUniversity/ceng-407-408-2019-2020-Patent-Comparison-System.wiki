@@ -5,7 +5,7 @@
 ### [1.1 Purpose](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document(SDD)#11-purpose-1)
 
 ### [1.2 Scope](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document(SDD)#12-scope-1)
-### [1.3 Overview of Document]
+### [1.3 Overview of Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document(SDD)#13-overview-of-document-1)
 ### [1.4 Motivation]
 ### [1.5 Design Approach]
 ### [1.5.1 Scrum Board with Tasks]
