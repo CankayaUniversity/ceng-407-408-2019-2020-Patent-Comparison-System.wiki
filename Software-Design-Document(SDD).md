@@ -29,7 +29,7 @@
 
 ### [4.1 Modelling Environment](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#41-modelling-environment-1)
 
-## [5. REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#5-references-1)
+## 5. REFERENCES
 
 
 
