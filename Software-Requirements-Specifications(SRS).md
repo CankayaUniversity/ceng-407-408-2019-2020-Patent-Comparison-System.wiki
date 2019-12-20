@@ -1,58 +1,58 @@
 ## 1. INTRODUCTION 
 
-1.1 Purpose
+* [1.1 Purpose](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications%28SRS%29/_edit#purpose)
 
-1.2 Scope of Project
+* [1.2 Scope of Project](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications%28SRS%29/_edit#scope-of-project)
 
-1.3 Glossary
+* [1.3 Glossary](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications%28SRS%29/_edit#glossary)
 
-1.4 References
+* [1.4 References](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications%28SRS%29/_edit#references)
 
-1.5 Overview of the Document
+* [1.5 Overview of the Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications%28SRS%29/_edit#overview-of-the-document)
 
 ## 2. OVERALL DESCRIPTION
 
-### 2.1 Product Perspective
+* [2.1 Product Perspective](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications%28SRS%29/_edit#product-perspective)
 
-2.1.1. Development Methodology
+* [2.1.1. Development Methodology](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications%28SRS%29/_edit#development-methodology)
 
 ### 2.2 Patent Characteristic
 
-2.2.1. Registration
+* [2.2.1. Registration](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications%28SRS%29/_edit#registration)
 
 ## 3.  REQUIREMENTS SPECIFICATION
 
 ### 3.1 External Interface Requirements
 
-3.1.1. User interfaces
+* [3.1.1. User interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications%28SRS%29/_edit#user-interfaces)
 
-3.1.2. Hardware interfaces
+* [3.1.2. Hardware interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications%28SRS%29/_edit#hardware-interfaces)
 
-3.1.3. Software interfaces
+* [3.1.3. Software interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications%28SRS%29/_edit#software-interfaces)
 
-3.1.4. Communications interfaces
+* [3.1.4. Communications interfaces](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications%28SRS%29/_edit#communications-interfaces)
 
 ### 3.2 Functional Requirements
 
-3.2.1. Profile Management Use Case
+* [3.2.1. Profile Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications%28SRS%29/_edit#profile-management-use-case)
 
-3.2.2. Comparison Mode Use Case
+* [3.2.2. Comparison Mode Use Case](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications%28SRS%29/_edit#comparison-mode-use-case)
 
 ### 3.3 Nonfunctional Requirement 
 
-3.3.1 Performance Requirement
+* [3.3.1 Performance Requirement](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications%28SRS%29/_edit#performance-requirement)
 
 ### 3.4 Software System attributes
 
-3.4.1. Portability
+* [3.4.1. Portability](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications%28SRS%29/_edit#portability)
 
-3.4.2. Performance
+* [3.4.2. Performance](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications%28SRS%29/_edit#performance)
 
-3.4.3. Usability
+* [3.4.3. Usability](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications%28SRS%29/_edit#usability)
 
-3.4.4. Adaptability
+* [3.4.4. Adaptability](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications%28SRS%29/_edit#adaptability)
 
-3.4.5. Scalability
+* [3.4.5. Scalability](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications%28SRS%29/_edit#scalability)
 
 ## 4. REFERENCES
 
