@@ -58,20 +58,20 @@
 
 # Software Requirements Specification
 
-## Purpose 
+## 1.1 Purpose 
 
 The purpose of this document is to provide information and details about the project to be conducted on patent comparison. Patent comparison will be developed in our project to find similarities of different products with multiple features and to prevent the repeated use of the same names.The most important goal here is that companies will be able to follow up on their own without having to pay extra fees for patent follow-up.
 
-## Scope of Project
+## 1.2 Scope of Project
 
 Currently the patent comparison programs is to do content analysis. Our goal is to make the patent classification based on the title and content. Patent comparison relates to comparing a patented product to a product intended to be produced. Patent Analysis and Comparison is indispensable for preventing the negative material - spiritual consequences that may be encountered later and for correct R & D structuring. In our project, we aim to program with Java or Python. Once our data set is provided by our company, our first job will be to process this data into the database. In doing so, we will explore several classification and clustering algorithms. If we want to give a few examples; k-means, Bayes Classifier ex. Thanks to the structure we have established, we aim to carry out our transactions quickly and accurately.
 
 
-## Glossary
+## 1.3 Glossary
 
 A patent for an inventions is granted by government to the inventor, giving the inventor the right to stop others, for a Limited period, from making, using or selling the invention without their permission.
 
-## References
+## 1.4 References
 
 D. Kukolj ; Z. Tekic ; Lj. Nikolic ; Z. Panjkov ; M. Pokric ; M. Drazic ; M. Vitas ; D. Nemet "Comparison of Algorithms for Patent Documents Clusterization ", 2012 Proceedings of the 35th International Convention MIPRO,2012.
 
@@ -81,7 +81,7 @@ Wang Chong-feng "The quality difference analysis between environmental patents a
 
 Yueli Tang ; Shengwei Hu "Comparison of micro auto patents between China an foreign company based on Patent Map", 2011 International Conference on Business Management and Electronic Information.
 
-## Overview of the Document
+## 1.5 Overview of the Document
 
 The second part of the document describes functionalities of the Patent Comparision System.Since we use a large data set in this project, we decided to choose a NoSQL database. NoSQL databases use a variety of data models to access and manage data, including documents, charts, key-values, in-memory, and search. Such databases are, specially optimized for applications requiring large data volumes, low latency, and flexible data models. We decided that we need an e dedicated server to store the our data set. Java and python will be used as software languages. We are continuing our research on software language.
 
