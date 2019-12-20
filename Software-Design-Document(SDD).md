@@ -2,33 +2,33 @@
 
 ## 1. INTRODUCTION
 
-### 1.1 Purpose (https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document(SDD)#11-purpose-1)
+### [1.1 Purpose](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document(SDD)#11-purpose-1)
 
-### 1.2 Scope 
-### 1.3 Overview of Document
-### 1.4 Motivation
-### 1.5 Design Approach
-### 1.5.1 Scrum Board with Tasks
+### [1.2 Scope] 
+### [1.3 Overview of Document]
+### [1.4 Motivation]
+### [1.5 Design Approach]
+### [1.5.1 Scrum Board with Tasks]
 
 
-### 2. ARCHITECTURE DESIGN
-### 2.1 Architecture Design 
-### 2.1.1 Profile Management
-### 2.1.2 Options Menu
-### 2.2 Class Diagram
-### 2.3 Activity Diagram 
-### 2.4 Database Diagram
+### [2. ARCHITECTURE DESIGN]
+### [2.1 Architecture Design] 
+### [2.1.1 Profile Management]
+### [2.1.2 Options Menu]
+### [2.2 Class Diagram]
+### [2.3 Activity Diagram] 
+### [2.4 Database Diagram]
 
-## 3. USE CASE REALIZATIONS
-### 3.1 Brief Description of Figure 
-### 3.1.1 GUI Design 
-### 3.1.2 Environment Design 
-### 3.1.3 Characteristic Search Design 
+## [3. USE CASE REALIZATIONS]
+### [3.1 Brief Description of Figure] 
+### [3.1.1 GUI Design] 
+### [3.1.2 Environment Design] 
+### [3.1.3 Characteristic Search Design] 
 
-## 4. ENVIRONMENT 
-### 4.1 Modelling Environment
+## [4. ENVIRONMENT] 
+### [4.1 Modelling Environment]
 
-## 5. REFERENCES
+## [5. REFERENCES]
 
 
 
