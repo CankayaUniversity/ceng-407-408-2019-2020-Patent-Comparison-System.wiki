@@ -1,6 +1,6 @@
 # Table of Contents
 
-## 1. INTRODUCTION
+## [1. INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#1-introduction)
 
 ### [1.1 Purpose](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document(SDD)#11-purpose-1)
 
@@ -11,7 +11,7 @@
 ### [1.5.1 Scrum Board with Tasks](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#151-scrum-board-with-tasks-1)
 
 
-### [2. ARCHITECTURE DESIGN](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#2-architecture-design-1)
+## [2. ARCHITECTURE DESIGN](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#2-architecture-design-1)
 ### [2.1 Architecture Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#21-architecture-design-1)
 ### [2.1.1 Profile Management](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#211-profile-management-1)
 ### [2.1.2 Options Menu](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#212-options-menu-1)
