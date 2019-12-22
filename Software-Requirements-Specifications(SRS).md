@@ -175,23 +175,23 @@ Figure 3.2.2
 
 The large size of our data set will significantly delay the user finding patent similarity rate. So we're going to need a quick search algorithm in this project. In order to give the user similarity rate in a short time, we need a quick search algorithm in this Project.
 
-## 3.3.2 Software System Attributes
+## 3.4 Software System Attributes
 
-### 3.3.3 Portability
+### 3.4.1 Portability
 
-### 3.3.4 Performance
+### 3.4.2 Performance
 
 * Patent name search should be fast.
 * The user should not be able to obtain patent names previously obtained.
 * The data should be classified well in the database.
 
-### 3.3.5 Usability
+### 3.4.3 Usability
 
 If the participant does not fill the places that need to be filled, he / she will receive an error message.
 
-### 3.3.6 Adaptability
+### 3.4.4 Adaptability
 
-### 3.3.7 Scalability
+### 3.4.5 Scalability
 
 Many participant uses the system at a time, there is scalability requirement.
 
