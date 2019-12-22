@@ -87,9 +87,9 @@ The second part of the document describes functionalities of the Patent Comparis
 
 # OVERALL DESCRIPTION
 
-## Product Perspective
+## 2.1 Product Perspective
 
-### Development Methodology
+### 2.1.1 Development Methodology
 
 Successful projects are managed well.Therefore, it is very important that we choose the methodology that will work best in our project.While developing the project, we have decided to use Scrum which is an agile software development methodology. Scrum; is one of the project management methodologies and it is used to manage complex software processes. In performing this management, it split the whole and follows a method based on repetition. It provides that the target is achieved through regular feedback and planning. It has a structure that is flexible for needs and open to innovations. Communication and teamwork are very important.
 The one most advantage of scrum is that reviewing each sprint before moving to another that testing is conducted throughout the process, so permits teams to change the scope of the project at whatever point.
@@ -97,15 +97,15 @@ The one most advantage of scrum is that reviewing each sprint before moving to a
 
 ## Patent Characteristic
 
-### Registration
+### 2.2.1 Registration
 
 We will use the database in the registration system of this project. We will create a database with the data sets. In order to search the system, we need to categorize the data in the database. This way, we will be able to easily access the data in our registration system and compare the similarity rate.
 
 # REQUIREMENTS SPECIFICATION
 
-## External Interface Requirements
+## 3.1External Interface Requirements
 
-### User interfaces
+### 3.1.1 User interfaces
 
 Our software will be able to work actively on all web-based platforms.
 What you can do in the user interface:
@@ -126,19 +126,19 @@ Unlike the user, the administrator will be able to make the features listed belo
 * Can data statistics in uploaded files 
 
 
-### Hardware interfaces
+### 3.1.2 Hardware interfaces
 
-### Software interfaces
+### 3.1.3 Software interfaces
 
 We will develop a web-based software interface during the testing phase of this project.
 
-### Communications interfaces
+### 3.1.4 Communications interfaces
 
 There are no external communications interface requirements.
 
-## Functional Requirements
+## 3.2 Functional Requirements
 
-### Profile Management Use Case
+### 3.2.1 Profile Management Use Case
 
 Use Case:
 * Register
@@ -153,7 +153,7 @@ Diagram:
 
 Figure 3.2.1
 
-### Comparison Mode Use Case
+### 3.2.2 Comparison Mode Use Case
 
 Use Case:
 
@@ -169,29 +169,29 @@ Diagram:
 
 Figure 3.2.2
 
-## Nonfunctional Requirement 
+##3.3 Nonfunctional Requirement 
 
-### Performance Requirement
+### 3.3.1 Performance Requirement
 
 The large size of our data set will significantly delay the user finding patent similarity rate. So we're going to need a quick search algorithm in this project. In order to give the user similarity rate in a short time, we need a quick search algorithm in this Project.
 
-## Software System Attributes
+## 3.3.2 Software System Attributes
 
-### Portability
+### 3.3.3 Portability
 
-### Performance
+### 3.3.4 Performance
 
 * Patent name search should be fast.
 * The user should not be able to obtain patent names previously obtained.
 * The data should be classified well in the database.
 
-### Usability
+### 3.3.5 Usability
 
 If the participant does not fill the places that need to be filled, he / she will receive an error message.
 
-### Adaptability
+### 3.3.6 Adaptability
 
-### Scalability
+### 3.3.7 Scalability
 
 Many participant uses the system at a time, there is scalability requirement.
 
