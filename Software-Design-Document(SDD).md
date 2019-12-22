@@ -21,9 +21,9 @@
 * [2.1.1 Profile Management](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#211-profile-management-1)
 
 * [2.1.2 Options Menu](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#212-options-menu-1)
-### [2.2 Class Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#22-class-diagram-1)
-### [2.3 Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#23-activity-diagram-1)
-### [2.4 Database Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#24-database-diagram-1)
+* [2.2 Class Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#22-class-diagram-1)
+* [2.3 Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#23-activity-diagram-1)
+* [2.4 Database Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document%28SDD%29/_edit#24-database-diagram-1)
 
 ## 3. USE CASE REALIZATIONS
 
