@@ -167,7 +167,7 @@ Datalarımız gelince ekleme yapacağız.
 
 ## 2.3 Activity Diagram 
 
-![image](https://user-images.githubusercontent.com/48414530/70805352-c3de9e00-1dc9-11ea-9ac7-ac7441e215ec.png)
+![ActivityDiagram](https://user-images.githubusercontent.com/48414530/71518818-be9f4a00-28c5-11ea-8bbd-04563579d391.png)
 
 Figure 2 - Activity diagram
 
