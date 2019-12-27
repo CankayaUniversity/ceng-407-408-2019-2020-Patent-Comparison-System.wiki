@@ -175,6 +175,8 @@ This diagram shows how our program can be used by users. The user can continue w
 
 ## 2.4 Database Diagram
 
+![new](https://user-images.githubusercontent.com/48414530/71518754-623c2a80-28c5-11ea-8553-015f63880261.png)
+
 
 ## 3. USE CASE REALIZATIONS
 ### 3.1 Brief Description of Figure 
