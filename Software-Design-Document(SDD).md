@@ -162,7 +162,8 @@ Exception: None
 
 
 ## 2.2 Class Diagram 
-Datalarımız gelince ekleme yapacağız.
+
+![classe](https://user-images.githubusercontent.com/48414530/71518849-e2fb2680-28c5-11ea-9332-831a78fed516.png)
 
 
 ## 2.3 Activity Diagram 
