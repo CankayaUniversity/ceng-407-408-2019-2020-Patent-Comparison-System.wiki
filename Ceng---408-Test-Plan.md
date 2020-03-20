@@ -1,4 +1,113 @@
-# 1)INTRODUCTION
+# Table Of Content
+
+# 1. INTRODUCTION	
+
+## 1.1 Version Control	
+
+## 1.2 Overview	
+
+## 1.3 Scope	
+
+## 1.4 Terminology	
+
+# 2.FEATURES TO BE TESTED	
+
+## 2.1 Graphical User Interface (GUI )	
+
+### 2.1.1 Web Site Interface	
+
+### 2.1.1.1 Adding a Patent (AP)
+	
+### 2.1.1.2 Patent Comparison (PC)
+	
+### 2.1.1.3 Patent Result (PR)	
+
+# 3. FEATURES NOT TO BE TESTED	
+
+# 4. ITEM PASS/FAIL CRITERIA	
+
+### Exit Criteria	
+
+# 5. REFERENCES	
+
+# 6. TEST DESIGN SPECIFICATIONS	
+
+## 6.1 Graphical User Interface (GUI)	
+
+### 6.1.1 Subfeatures to be tested	
+
+### 6.1.1.1 Useful_Information Button(GUI_Info)	
+
+### 6.1.1.2 User Login Button (GUI_UserLog)	
+
+### 6.1.1.3 Guest Login Button(GUI_GuesstLog)	
+
+### 6.1.1.4 See_Old_Reports Button(GUI_SeeRep)	
+
+### 6.1.1.5  Make_New_Comparison Button (GUI_NewComp)	
+
+### 6.1.1.6  Yes_Patent Button(GUI_Yespat)	
+
+### 6.1.1.7 No_Patent Button(GUI_Nopat)	
+
+### 6.1.1.8 Save_Info Button(GUI_Save)	
+
+### 6.1.1.9 Exit_Button(GUI_Ex)	
+
+### 6.1.1.10 Admin Login (GUI.ADLG)	
+
+### 6.1.1.11 Admin Control  (GUI.ADC_ADDQ)
+	
+### 6.1.1.12 Admin Control Delete Patent (GUI.ADC_DELQ)	
+
+### 6.1.1.13 Admin Control Update Patent(GUI.ADC_UPDQ)	
+
+
+### 6.1.2 Test Cases	
+
+* * GUI_Info	
+* * GUI_UserLog	
+* * GUI_GuesstLog	
+* * GUI_SeeRep	
+* * GUI_NewComp	
+* * GUI_Yespat	
+* * GUI_Nopat	
+* * GUI_Save	
+* * GUI_Ex	
+* * GUI.ADLG	
+* * GUI.ADC_ADDQ	
+* * GUI.ADC_DELQ	
+* * GUI.ADC_UPDQ	
+
+## 6.2 WebSite Interface	
+
+### 6.2.1 Subfeatures to be tested
+	
+### 6.2.1.1 Adding a Patent (AP)
+	
+### 6.2.1.2 Patent Comparison (PC)	
+
+### 6.2.1.3 Patent Result (PR)	
+
+### 6.2.2  Test Cases
+	
+# 7. DETAILED TEST CASES
+	
+## 7.1    AP.AD.01
+	
+## 7.2    AP.GT.01
+	
+## 7.3    PC.AD.01	
+
+## 7.4    PC.GT.01
+	
+## 7.5    PR.AD.01
+	
+## 7.6    PR.GT.01
+	
+
+
+# INTRODUCTION
 
 ## 1.1 Version Control
 
