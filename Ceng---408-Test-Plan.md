@@ -172,8 +172,11 @@ Here list all the related test cases for this feature
 
 ![Ekran Görüntüsü (41)](https://user-images.githubusercontent.com/48414530/77158041-9766ac00-6ab3-11ea-8874-9587cda10f27.png)
 
-
 ## 7.4    PC.GT.01
+
+![Ekran Görüntüsü (45)](https://user-images.githubusercontent.com/48414530/77158203-deed3800-6ab3-11ea-9f9c-b90f5d56b18f.png)
+
+![Ekran Görüntüsü (46)](https://user-images.githubusercontent.com/48414530/77158211-e1e82880-6ab3-11ea-92ad-cc4b443a0c4c.png)
 
 ## 7.5    PR.AD.01
 
