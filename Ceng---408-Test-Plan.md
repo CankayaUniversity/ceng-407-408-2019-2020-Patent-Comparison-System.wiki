@@ -186,6 +186,9 @@ Here list all the related test cases for this feature
 
 ## 7.6    PR.GT.01
 
+![Ekran Görüntüsü (49)](https://user-images.githubusercontent.com/48414530/77158513-85d1d400-6ab4-11ea-8bf5-4b8215fbe801.png)
+
+![Ekran Görüntüsü (50)](https://user-images.githubusercontent.com/48414530/77158527-88342e00-6ab4-11ea-8684-64e6fcab7533.png)
 
 
 
