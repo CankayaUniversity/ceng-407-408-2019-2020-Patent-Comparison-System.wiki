@@ -162,6 +162,10 @@ Here list all the related test cases for this feature
 
 ## 7.2    AP.GT.01
 
+![Ekran Görüntüsü (37)](https://user-images.githubusercontent.com/48414530/77157854-3d65e680-6ab3-11ea-85e3-173cc97ce1fa.png)
+
+![Ekran Görüntüsü (38)](https://user-images.githubusercontent.com/48414530/77157858-3fc84080-6ab3-11ea-8113-bf124a8f504f.png)
+
 ## 7.3    PC.AD.01
 
 ## 7.4    PC.GT.01
