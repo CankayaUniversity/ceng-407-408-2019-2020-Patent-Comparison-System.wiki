@@ -65,19 +65,19 @@
 
 ### 6.1.2 Test Cases	
 
-* * GUI_Info	
-* * GUI_UserLog	
-* * GUI_GuesstLog	
-* * GUI_SeeRep	
-* * GUI_NewComp	
-* * GUI_Yespat	
-* * GUI_Nopat	
-* * GUI_Save	
-* * GUI_Ex	
-* * GUI.ADLG	
-* * GUI.ADC_ADDQ	
-* * GUI.ADC_DELQ	
-* * GUI.ADC_UPDQ	
+ * GUI_Info	
+ * GUI_UserLog	
+ * GUI_GuesstLog	
+ * GUI_SeeRep	
+ * GUI_NewComp	
+ * GUI_Yespat	
+ * GUI_Nopat	
+ * GUI_Save	
+ * GUI_Ex	
+ * GUI.ADLG	
+ * GUI.ADC_ADDQ	
+ * GUI.ADC_DELQ	
+ * GUI.ADC_UPDQ	
 
 ## 6.2 WebSite Interface	
 
@@ -93,18 +93,18 @@
 	
 # 7. DETAILED TEST CASES
 	
-## 7.1    AP.AD.01
-	
-## 7.2    AP.GT.01
-	
-## 7.3    PC.AD.01	
+*  7.1    AP.AD.01
+* 	
+*  7.2    AP.GT.01
+* 	
+*  7.3    PC.AD.01	
 
-## 7.4    PC.GT.01
-	
-## 7.5    PR.AD.01
-	
-## 7.6    PR.GT.01
-	
+*  7.4    PC.GT.01
+* 	
+*  7.5    PR.AD.01
+* 	
+*  7.6    PR.GT.01
+* 	
 
 
 # INTRODUCTION
