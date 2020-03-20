@@ -126,6 +126,11 @@ Admins can update patent from the system by entering the patent ID of the inform
 Here list all the related test cases for this feature
 
 
+![Ekran Görüntüsü (27)](https://user-images.githubusercontent.com/48414530/77156944-79984780-6ab1-11ea-85de-9da9877154db.png)
+
+
+
+
 
 
 
