@@ -26,7 +26,7 @@
 
 # 4. ITEM PASS/FAIL CRITERIA	
 
-### Exit Criteria	
+* Exit Criteria	
 
 # 5. REFERENCES	
 
