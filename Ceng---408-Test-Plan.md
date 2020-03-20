@@ -180,6 +180,10 @@ Here list all the related test cases for this feature
 
 ## 7.5    PR.AD.01
 
+![Ekran Görüntüsü (47)](https://user-images.githubusercontent.com/48414530/77158379-3c818480-6ab4-11ea-832e-3756c803510f.png)
+
+![Ekran Görüntüsü (48)](https://user-images.githubusercontent.com/48414530/77158384-3f7c7500-6ab4-11ea-8289-9c28221ff61c.png)
+
 ## 7.6    PR.GT.01
 
 
