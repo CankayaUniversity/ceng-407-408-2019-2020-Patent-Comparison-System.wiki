@@ -150,6 +150,10 @@ Users see the patent results they compare.
 Here list all the related test cases for this feature
 
 
+![Ekran Görüntüsü (32)](https://user-images.githubusercontent.com/48414530/77157344-32f71d00-6ab2-11ea-8294-95d5bebd165e.png)
+
+
+
 
 
 
