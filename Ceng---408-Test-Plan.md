@@ -63,5 +63,69 @@ If our system's patent registration system and patent comparison system provide 
 * https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document(SDD)
 * https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications(SRS)
 
+# 6. TEST DESIGN SPECIFICATIONS
+
+## 6.1 Graphical User Interface (GUI)
+        
+### 6.1.1 Subfeatures to be tested
+
+### 6.1.1.1 Useful_Information Button(GUI_Info)
+                       
+User can access detailed information about the patent by using this button.
+
+### 6.1.1.2 User Login Button (GUI_UserLog)
+
+The user must login to the system by entering the password in order to use the system.
+
+###  6.1.1.3 Guest Login Button(GUI_GuesstLog)
+
+Users who want to use the application as a guest can use this button
+
+### 6.1.1.4 See_Old_Reports Button(GUI_SeeRep)
+
+Member users can use this button to see all the results of their comparison.
+
+### 6.1.1.5  Make_New_Comparison Button (GUI_NewComp)
+
+All users can use this button to compare their patents.
+
+### 6.1.1.6  Yes_Patent Button(GUI_Yespat)
+
+User will use this button if he/she patent owner
+
+### 6.1.1.7 No_Patent Button(GUI_Nopat)
+
+If the user is not a patent holder, he/she will use this button
+
+### 6.1.1.8 Save_Info Button(GUI_Save)
+
+The user will use this button after entering the data to be entered. The data is saved to the database.
+
+### 6.1.1.9 Exit_Button(GUI_Ex)
+
+Participant can close the application with selecting “Exit” button.
+
+### 6.1.1.10 Admin Login (GUI.ADLG) 
+
+Admin have to login to the system by entering password for being able to change patent.
+
+###  6.1.1.11 Admin Control  (GUI.ADC_ADDQ) 
+
+Administrators can check the patent contents by entering the system.
+
+###  6.1.1.12 Admin Control Delete Patent (GUI.ADC_DELQ) 
+
+Admins can delete patent from the system by entering the patent ID of the information from the information list.
+
+###  6.1.1.13 Admin Control Update Patent(GUI.ADC_UPDQ) 
+
+Admins can update patent from the system by entering the patent ID of the information from the information list.
+
+### 6.1.2 Test Cases
+
+Here list all the related test cases for this feature
+
+
+
 
 
