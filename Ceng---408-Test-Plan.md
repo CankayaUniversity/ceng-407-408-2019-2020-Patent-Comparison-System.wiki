@@ -21,7 +21,8 @@ The efficiency of our project will be determined within the scope of this docume
 ![Ekran Görüntüsü (24)](https://user-images.githubusercontent.com/48414530/77155690-f7a71f00-6aae-11ea-9182-0fdd5e44c78f.png)
 
 # 2.FEATURES TO BE TESTED
-	We aim to test every detail in our system. Our patent insertion system, our patent similarity system an finally we will test our system of presenting similar patents.
+
+We aim to test every detail in our system. Our patent insertion system, our patent similarity system an finally we will test our system of presenting similar patents.
 
 ## 2.1 Graphical User Interface (GUI ) 
 	
@@ -32,7 +33,9 @@ In the project, it is for the graphical user interface. The GUI section is divid
 There will be a button on the website with links and articles that will be useful for understanding the patent content. It will be checked whether these buttons are oriented correctly. The user will enter their information in order to use our application. It will be tested whether this information is correctly recorded in the database.
 
 ### 2.1.1.1 Adding a Patent (AP) 
-	In this section, the user will enter the patent content. There are 2 types of users. Users will 	save the invention contents to the system. We will check that the patent data registered by our users to the system will be recorded correctly.
+
+In this section, the user will enter the patent content. There are 2 types of users. Users will 	save the invention contents to the system. We will check that the patent data registered by our users to the system will be recorded correctly.
+
 ###     2.1.1.2 Patent Comparison (PC)  
 
 In this section, we will test the system that allows users to compare the patent files with other patent contents in the system and test the similarity given to the screen.
@@ -51,14 +54,14 @@ If our system's patent registration system and patent comparison system provide 
 
 ## Exit Criteria
 
-100% of the test cases are executed
-70% of the test cases passed
-All High and Medium Priority test cases passed
+* 100% of the test cases are executed
+* 70% of the test cases passed
+* All High and Medium Priority test cases passed
 
 # 5. REFERENCES
 
-https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document(SDD)
-https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications(SRS)
+* https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document(SDD)
+* https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications(SRS)
 
 
 
