@@ -168,6 +168,11 @@ Here list all the related test cases for this feature
 
 ## 7.3    PC.AD.01
 
+![Ekran Görüntüsü (40)](https://user-images.githubusercontent.com/48414530/77158034-946bbb80-6ab3-11ea-836f-6f24c77fd0b8.png)
+
+![Ekran Görüntüsü (41)](https://user-images.githubusercontent.com/48414530/77158041-9766ac00-6ab3-11ea-8874-9587cda10f27.png)
+
+
 ## 7.4    PC.GT.01
 
 ## 7.5    PR.AD.01
