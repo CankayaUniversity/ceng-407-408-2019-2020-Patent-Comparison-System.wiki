@@ -129,6 +129,29 @@ Here list all the related test cases for this feature
 
 ![Ekran Görüntüsü (28)](https://user-images.githubusercontent.com/48414530/77156984-8c128100-6ab1-11ea-8c92-5761e1151b0b.png)
 
+## 6.2 WebSite Interface
+
+### 6.2.1 Subfeatures to be tested
+
+### 6.2.1.1 Adding a Patent (AP) 
+
+Our members can add patents to our system.
+
+### 6.2.1.2 Patent Comparison (PC)  
+
+Those who use it with the patent comparison system can make a patent comparison.
+
+### 6.2.1.3 Patent Result (PR)
+
+Users see the patent results they compare.
+
+### 6.2.2  Test Cases
+
+Here list all the related test cases for this feature
+
+
+
+
 
 
 
