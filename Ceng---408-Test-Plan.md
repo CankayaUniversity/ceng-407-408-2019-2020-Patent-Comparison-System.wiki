@@ -93,18 +93,18 @@
 	
 # 7. DETAILED TEST CASES
 	
-*  7.1    AP.AD.01
-* 	
-*  7.2    AP.GT.01
-* 	
-*  7.3    PC.AD.01	
+* 7.1   AP.AD.01
 
-*  7.4    PC.GT.01
-* 	
-*  7.5    PR.AD.01
-* 	
-*  7.6    PR.GT.01
-* 	
+* 7.2   AP.GT.01
+	
+* 7.3   PC.AD.01	
+
+* 7.4   PC.GT.01
+	
+* 7.5   PR.AD.01
+	
+* 7.6    PR.GT.01
+	
 
 
 # INTRODUCTION
