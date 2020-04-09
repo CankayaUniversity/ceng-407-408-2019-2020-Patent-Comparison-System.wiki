@@ -159,13 +159,20 @@ We will determine the criteria for the patent comparison algorithm ourselves. Th
 
 # 4. ITEM PASS/FAIL CRITERIA
 
-If our system's patent registration system and patent comparison system provide 60 percent data as a result of the test, it means that it failed.
+* Item Pass
+
+In order to accept that our application is successful, the components in our system must work synchronously.
+All three components in our system (patent insertion, patent comparison, patent result) should work flawlessly.
+
+* Fail Criteria
+
+In order for our system to be considered unsuccessful, our patent addition, patent comparison and patent result display components should not work effectively.
 
 ## Exit Criteria
 
-* 100% of the test cases are executed
-* 70% of the test cases passed
-* All High and Medium Priority test cases passed
+* 100% Test scenarios all worked effectively.
+* 60% Patent addition and patent comparison components worked effectively on the system.
+* 0% No components we have prepared in our system have worked.
 
 # 5. REFERENCES
 
