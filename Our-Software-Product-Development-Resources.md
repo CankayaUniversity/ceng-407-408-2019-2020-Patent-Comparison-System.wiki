@@ -53,5 +53,9 @@ We had to install many add-on packages. We have installed 'djongo' for the Mongo
 # MongoDB Setup
 
 ## Step 1 — Download the MongoDB MSI Installer Package
+
+![res1](https://user-images.githubusercontent.com/48414530/80651695-0e15a280-8a7f-11ea-95ef-125ab79e9478.png)
+
 ## Step 2 — Install MongoDB with the Installation Wizard
-##Step 3— Command Screen Operations
+
+## Step 3— Command Screen Operations
