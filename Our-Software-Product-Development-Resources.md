@@ -35,7 +35,12 @@ We did the Django installation with the help of pip.
 
 To test the setup to cmd:
 
-//3 image 
+![page11](https://user-images.githubusercontent.com/48414530/80651456-9d6e8600-8a7e-11ea-8e50-e3dabff1d9db.png)
+
+![page12](https://user-images.githubusercontent.com/48414530/80651457-9e071c80-8a7e-11ea-98e2-039ab9670a39.png)
+
+![page13](https://user-images.githubusercontent.com/48414530/80651459-9e071c80-8a7e-11ea-9120-13aaf7c11902.png)
+
 
 If you have printed this way, you have done a correct installation.
 
