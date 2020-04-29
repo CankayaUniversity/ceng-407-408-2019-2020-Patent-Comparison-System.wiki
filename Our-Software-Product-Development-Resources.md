@@ -30,7 +30,8 @@ To use Django, you must first have Python installed on your computer. (When you 
 
 We did the Django installation with the help of pip.
 
-//image 
+![page10](https://user-images.githubusercontent.com/48414530/80651451-9cd5ef80-8a7e-11ea-8060-8547faf23ee5.png)
+ 
 
 To test the setup to cmd:
 
