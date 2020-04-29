@@ -69,3 +69,12 @@ We had to install many add-on packages. We have installed 'djongo' for the Mongo
 ![res6](https://user-images.githubusercontent.com/48414530/80651703-0fdf6600-8a7f-11ea-80c2-3fd771ced301.png)
 
 ## Step 3— Command Screen Operations
+
+* On the Command prompt screen
+
+cd C: \ Program Files \ MongoDB \ Server \ 4.0 \ bin
+Write the command on the screen and go to the relevant directory and run the service with the keyword mongod.
+
+* If you want to run when you type mongod on the screen instead of going to the same directory and running every service run. You need to add environment variables as paths.
+Adding to Environment Variables and Adding a Database Folder
+In order for the server to stand up in any directory on the command screen, we need to add the directory where the server is located as a path.
