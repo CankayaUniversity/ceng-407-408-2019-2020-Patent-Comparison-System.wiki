@@ -58,4 +58,14 @@ We had to install many add-on packages. We have installed 'djongo' for the Mongo
 
 ## Step 2 — Install MongoDB with the Installation Wizard
 
+![res2](https://user-images.githubusercontent.com/48414530/80651697-0eae3900-8a7f-11ea-9771-be7ef86c7bc0.png)
+
+![res3](https://user-images.githubusercontent.com/48414530/80651700-0f46cf80-8a7f-11ea-8a35-7daed13014e3.png)
+
+![res4](https://user-images.githubusercontent.com/48414530/80651701-0f46cf80-8a7f-11ea-9d36-8dfc8f1d2cf6.png)
+
+![res5](https://user-images.githubusercontent.com/48414530/80651702-0fdf6600-8a7f-11ea-9715-c730d189090b.png)
+
+![res6](https://user-images.githubusercontent.com/48414530/80651703-0fdf6600-8a7f-11ea-80c2-3fd771ced301.png)
+
 ## Step 3— Command Screen Operations
