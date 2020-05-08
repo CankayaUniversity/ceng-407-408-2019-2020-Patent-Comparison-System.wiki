@@ -487,7 +487,7 @@ Describe any other requirements. Use this style for the paragraph. Use this styl
 
 ### 5.1.1	 Purpose
 
-Describe purpose of this section. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
+
 
 ### 5.1.2	Scope
 
