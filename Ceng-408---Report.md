@@ -724,107 +724,31 @@ Users see the patent results they compare.
 
 ### 6.7.1	AP.AD.01
 
-Table 8 LG.AD.01
-TC_ID	AP.AD.01
-Purpose	Adding patents to the system.
-Requirements	6.6.15
-Priority	High.
-Estimated Time Needed	5 Minutes
-Dependency	The administrator must be online on the system.
-Setup	The admin interface  opens.
-Procedure		[A01] Admin logs on the system.
-		[A02] It enters the patent data into the system.
-		[A03] Presses the save to system button.
-		[A04] Click on the “Login” button.
-		[V01] The patent is successfully registered on the system.
-				-
-Cleanup	Logout
+![Ekran Görüntüsü (52)](https://user-images.githubusercontent.com/48414530/81447529-79e5c280-9185-11ea-839d-c6b4130fa17d.png)
 
 ### 6.7.2	AP.GT.01
 
-Table 9 AP.GT.01
-TC_ID	AP.GT.01
-Purpose	Adding patents to the system.
-Requirements	6.6.15
-Priority	High.
-Estimated Time Needed	5 Minutes
-Dependency	The guest user must be a member of the system.
-Setup	For members, the page opens..
-Procedure		[A01] The user must be a member of the system.
-		[A02] It must be online in the system.
-		[A03] Add patent information to the system.
-		[A04] Data is saved to the system with the Save button.
-		[V01] Observe that the login is successful and the admin page appears.
-				-
-Cleanup	Logout
+![Ekran Görüntüsü (53)](https://user-images.githubusercontent.com/48414530/81447531-7a7e5900-9185-11ea-9772-37d64db338ee.png)
+
 
 ### 6.7.3	PC.AD.01
 
-Table 10 LG.AD.01
-TC_ID	PC.AD.01
-Purpose	Patent comparison
-Requirements	6.6.16
-Priority	High.
-Estimated Time Needed	10 Minutes
-Dependency	Patent comparison and results.
-Setup	Admin page must be online.
-Procedure		[A01] Admin logs on the system.
-		[A02] It enters the patent data into the system.
-		[A03] Comparison data are selected.
-		[A04] The system compares.
-				-
-Cleanup	Logout
+![Ekran Görüntüsü (54)](https://user-images.githubusercontent.com/48414530/81447533-7b16ef80-9185-11ea-9a77-9b5c88d9dd3f.png)
 
 ### 6.7.4	PC.GT.01
 
-Table 11 LG.AD.01
-TC_ID	AP.AD.01
-Purpose	Patent comparison
-Requirements	6.6.16
-Priority	High.
-Estimated Time Needed	10 Minutes
-Dependency	Patent comparison and results.
-Setup	Guest must be online.
-Procedure		[A01] Guest logs on the system.
-		[A02] It enters the patent data into the system.
-		[A03] Presses the save to system button.
-		[A04] Comparison data are selected.
-		[V01] The patent is successfully comparison on the system.
-				-
-Cleanup	Logout
+
+![Ekran Görüntüsü (55)](https://user-images.githubusercontent.com/48414530/81447535-7b16ef80-9185-11ea-8854-97d8555e0643.png)			-
 
 ### 6.7.5	PR.AD.01
-		Table 12 LG.AD.01
-TC_ID	AP.AD.01
-Purpose	Viewing patent results
-Requirements	6.6.17
-Priority	High.
-Estimated Time Needed	5 Minutes
-Dependency	The administrator must be online on the system.
-Setup	The admin interface  opens.
-Procedure		[A01] The manager goes online in the system.
-		[A02] Patents ID are entered into the system.
-		[A03] Presses the search button.
-		[V01] The result are listed in detail.
-				-
-Cleanup	Logout
+
+
+![Ekran Görüntüsü (56)](https://user-images.githubusercontent.com/48414530/81447537-7b16ef80-9185-11ea-9a96-94304c3a4dd1.png)
 
 ### 6.7.6	PR.GT.01
 
-Table 13 LG.AD.01
-TC_ID	AP.AD.01
-Purpose	Viewing patent results
-Requirements	6.6.17
-Priority	High.
-Estimated Time Needed	5 Minutes
-Dependency	The guest must be online on the system.
-Setup	The guest interface  opens.
-Procedure		[A01] Guest logs on the system.
-		[A02] Patents ID are entered into the system.
-		[A03] Presses the search button.
-		[V01] The result are listed.
-				-
-Cleanup	Logout
+
+![Ekran Görüntüsü (57)](https://user-images.githubusercontent.com/48414530/81447538-7baf8600-9185-11ea-8b06-30921081cece.png)
 
 
 
