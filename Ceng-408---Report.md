@@ -567,11 +567,14 @@ Use this style for the paragraph. Use this style for the paragraph. Use this sty
 ## 5.6	Interface design
 
 ![Ekran Görüntüsü (63)](https://user-images.githubusercontent.com/48415547/81448564-3ee48e80-9187-11ea-9178-749ab1886035.png)
+Figure 1 Home Page
 
 ![Ekran Görüntüsü (65)](https://user-images.githubusercontent.com/48415547/81448607-5459b880-9187-11ea-8f09-bbcb5f55b957.png)
+Figure 2 Our Vision
 
 ![Ekran Görüntüsü (67)](https://user-images.githubusercontent.com/48415547/81448612-5754a900-9187-11ea-9336-b8b3285f5b98.png)
 
+Figure 3 Form
 
 ## 5.7	 Help system design
 
