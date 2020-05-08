@@ -1,206 +1,232 @@
 
 ![Ekran Görüntüsü (36)](https://user-images.githubusercontent.com/48414530/81444530-f7a6cf80-917f-11ea-9e26-8675dacf383c.png)
 
-Table of Contents
-Table of Contents	ii
-Abstract	v
-Özet:	v
-1.	Introduction	1
-1.1	Company Background	1
-1.2	Problem Statement	1
-1.3	Background or Related Work	1
-1.4	Solution Statement	1
-1.5	Contribution	1
-2.	Literature Search	2
-2.1	Library Research	2
-2.2	Internet Research	2
-3.	Summary	2
-3.1	Summary of Conceptual Solution	2
-3.2	Technology Used	2
-4.	Software Requirements Specification	3
-4.1	Introduction	3
-4.1.1	Purpose	3
-4.1.2	Scope of Project	3
-4.1.3	Glossary	3
-4.1.4	References	4
-4.1.5	Overview of Document	5
-4.2	Overall Description	5
-4.2.1	Product Perspective	5
-4.2.2	Development Methodology	5
-4.2.3	Product Functions	5
-4.2.4	User Characteristics	7
-4.2.5	Constraints	7
-4.2.6	Assumptions and Dependencies	8
-4.3	Requirements Specification	8
-4.3.1	External Interface Requirements	8
-4.3.2	Functional Requirements	9
-4.3.3	Performance Requirements	10
-4.3.4	Design constraints	11
-4.3.5	Software system attributes	11
-4.3.6	Other Requirements	12
-5.	Software Design Description	13
-5.1	Introduction	13
-5.1.1	Purpose	13
-5.1.2	Scope	13
-5.1.3	Glossary	13
-5.1.4	References	14
-5.1.5	Overview of document	14
-5.2	Deployment diagram	14
-5.3	Architecture design (You can use your sections and headers)	14
-5.3.1	SDD subsections here…	14
-5.3.2	SDD subsections here…	15
-5.4	Data structure design (You can use your sections and headers)	15
-5.5	Use case realizations	16
-5.5.1	Use Case: Use Case 1 (Add use cases here)	16
-5.5.2	Use Case: Use Case 2 (Add use cases here) and so on…	17
-5.6	Interface design	17
-5.7	Help system design	18
-5.8	Index	18
-6.	Test Plan	59
-6.1	Introduction	59
-6.1.1	Version Control	59
-6.1.2	Overview	59
-6.1.3	Scope	59
-6.1.4	Terminology	59
-6.2	Features to be tested	59
-6.2.1	Login (LG) << Specify the name and acronym of the feature here	59
-6.2.2	Add User (AU) << Specify the name and acronym of the feature here	60
-6.3	Features not to be testes	60
-6.4	Item pass / fail criteria	60
-6.4.1	Exit Criteria	60
-6.5	References	60
-6.6	Test design specifications	60
-6.6.1	Login (LG) (Features to be tested)	60
-6.6.2	Add User (AU) (Features to be tested)	61
-6.7	Detailed Test Cases	59
-6.7.1	LG.AD.01	59
-6.7.2	LG.AD.02	59
-7.	Test Results	59
-7.1	Individual Test Results	59
-7.2	Summary of Test Results	60
-7.3	Exit Criteria	60
-7.4	Known Problems	60
-7.5	Conclusion	60
-8.	Conclusions	61
-Acknowledgement	61
-References	61
-Appendices	61
+# Table of Contents
+
+# 1.	Introduction	
+## 1.1	Company Background	
+## 1.2	Problem Statement	
+## 1.3	Background or Related Work	
+## 1.4	Solution Statement	
+## 1.5	Contribution	
+# 2.	Literature Search	
+## 2.1	Library Research	
+## 2.2	Internet Research	
+# 3.	Summary	
+## 3.1	Summary of Conceptual Solution	
+## 3.2	Technology Used	
+# 4.	Software Requirements Specification	
+## 4.1	Introduction	
+### 4.1.1	Purpose	
+### 4.1.2	Scope of Project	
+### 4.1.3	Glossary	
+### 4.1.4	References	
+### 4.1.5	Overview of Document	
+## 4.2	Overall Description	
+### 4.2.1	Product Perspective	
+### 4.2.2	Development Methodology	
+### 4.2.3	Product Functions	
+### 4.2.4	User Characteristics	
+### 4.2.5	Constraints	
+### 4.2.6	Assumptions and Dependencies	
+## 4.3	Requirements Specification	
+### 4.3.1	External Interface Requirements	
+### 4.3.2	Functional Requirements	
+### 4.3.3	Performance Requirements	
+### 4.3.4	Design constraints	
+### 4.3.5	Software system attributes	
+### 4.3.6	Other Requirements	
+# 5.	Software Design Description	
+## 5.1	Introduction	
+### 5.1.1	Purpose	
+### 5.1.2	Scope	
+### 5.1.3	Glossary	
+### 5.1.4	References	
+### 5.1.5	Overview of document	
+## 5.2	Deployment diagram	
+## 5.3	Architecture design (You can use your sections and headers)	
+### 5.3.1	SDD subsections here…	
+### 5.3.2	SDD subsections here…	
+## 5.4	Data structure design (You can use your sections and headers)	
+## 5.5	Use case realizations	
+### 5.5.1	Use Case: Use Case 1 (Add use cases here)	
+### 5.5.2	Use Case: Use Case 2 (Add use cases here) and so on…	
+## 5.6	Interface design	
+## 5.7	Help system design	
+## 5.8	Index	
+# 6.	Test Plan	
+## 6.1	Introduction	
+### 6.1.1	Version Control	
+### 6.1.2	Overview	
+### 6.1.3	Scope	
+### 6.1.4	Terminology	
+## 6.2	Features to be tested	
+### 6.2.1	Login (LG) << Specify the name and acronym of the feature here	
+### 6.2.2	Add User (AU) << Specify the name and acronym of the feature here	
+## 6.3	Features not to be testes	
+## 6.4	Item pass / fail criteria	
+### 6.4.1	Exit Criteria	
+## 6.5	References	
+## 6.6	Test design specifications	
+### 6.6.1	Login (LG) (Features to be tested)	
+### 6.6.2	Add User (AU) (Features to be tested)	
+# 6.7	Detailed Test Cases	
+### 6.7.1	LG.AD.01	
+### 6.7.2	LG.AD.02	
+# 7.	Test Results	
+## 7.1	Individual Test Results	
+## 7.2	Summary of Test Results	
+## 7.3	Exit Criteria	
+## 7.4	Known Problems	
+## 7.5	Conclusion	
+# 8.	Conclusions	
+# Acknowledgement	
+# References	
+# Appendices	
 
  
-Abstract
+# Abstract
+
 The abstract should contain a very short description (100 - 250 words) of the report. When you write the abstract, imagine that the reader will not read anything else, but you must get your major point across immediately. This, in fact, is what abstracts are all about. Keep in mind that an abstract represents a very short summary of the entire report and should not simply be a subset of the introduction or conclusion section. 
 First state the a) problem to be solved, and then b) your solution. Then specify c) your key results from the work and what you learned from the research.
-Key words:
+
+# Key words:
+
 This section describes the least 3 key words of the project. (Please refer key word description list provided by YÖK)
-Özet:
+
+# Özet:
+
 Özet bölümü raporun çok kısa (100 – 250 kelime) olarak tanımını içermelidir. Özet yazarken, okuyucunun başka bir şey okumayacağı düşünülmelidir ama sadece önemli noktaların üzerinde durulmalıdır. Aslında bu bölüm tümü hakkındadır. Bu bölüm tüm raporun kısa bir özeti olduğu unutulmamalıdır ve giriş ve sonuç bölümlerinin bir alt elemanı değildir.
 İlk bölüm a) çözülecek problem ve sonra b) senin çözümün, c) çalışma sonucunda öğrendiklerinden çıkardığın önemli sonuçlar.
-Anahtar Kelimeler:
+
+# Anahtar Kelimeler:
+
 Bu bölümde projeyi anlatan temel kelimeler kullanılacak.
 
  
-1.	  Introduction
+# 1.	  Introduction
+
 The introduction should be approximately 0.5 to one page in length, and should contain the following information: 
-1.1	Company Background
+
+## 1.1	Company Background
+
 ONUR is a leading engineering and system integration provider company based in Turkey. ONUR has been providing value-added services in both defense and civil communication fields since 1980.  
 ONUR initially started to operate as a sub-contractor for larger companies, especially in their military projects electrification and electronics installation works. After a few years of experience, ONUR was awarded projects from the Turkish MOD/NATO for Turkish and US Bases around Turkey as the main contractor.
 ONUR became an incorporation in 1991 to accommodate the growing work capacity. Due to our many years of experience with foreign companies in the contracting field, we are also carrying out representation activities for several reputable foreign companies in Turkey for the sales and integration of their products. Our main clients for these activities are Turkish MOD, Army, Navy, Air Force, Railways, State Airports General Directorate, Turkish Telecom, Turkish State Meteorological Service.
 Onur Mühendislik has 4 main fields of activity:
-•	Voice Communication Systems
-•	Air Traffic Control Systems
-•	Network Supported Capability and Communication Systems
-•	Cyber Security Solutions
+*	Voice Communication Systems
+*	Air Traffic Control Systems
+*	Network Supported Capability and Communication Systems
+*	Cyber Security Solutions
 They work with civil and military customers in the areas they operate.
-1.2	Problem Statement
+
+## 1.2	Problem Statement
+
 When people apply for patents, it is a long process to look for similar patents and have patents approved. Here we have developed a platform to shorten time and enable people to learn patent results more easily. This platform has increased the quality of the patent search process in terms of time and scope in the research conducted at the Turkish Patent Institute. This project also continues to demonstrate limited comparison features of existing patent comparison systems and to develop an alternative, more advanced patent comparison system.
 
 Briefly, the invention is defined in the art as the solution of a technical problem. The most convenient way for an individual to benefit from the invention is to provide patent protection for the invention. The transformation of an invention into a patent (registration as a patent) is the result of the process that begins when the inventor applies to a patent office. The inventors have in Turkey, Turkish Patent Institute is doing patent application. TPE has 45 patent classes. The purpose of our project is to find out which patent belongs to which class and whether there is another patent with the same content in the same class.
 
-1.3	Related Work
+## 1.3	Related Work
 
 Our program, which works on patent search and similarity display, has variants that perform similar operations. There are a lot of sites available for patent comparison. These search algorithms allow you to search through patents using specific phrases , keywords, patent number, etc.
-o	USPTO Patent Database
+
+*	USPTO Patent Database
 USPTO has its own patent database. This resource is free to use.USPTO offers full text of U.S. patents and patent applications from 1790 until the present.
 You can search by between 1790 to 1975:
-•	date
-•	classification number
-•	patent number
+*	date
+*	classification number
+*	patent number
+
 You can search by from 1976 until the present:
-•	patent number
-•	date of issue
-•	technical features in the patent
-•	keyword
-•	name of inventors
-•	name of company
-•	date of application 
+
+*	patent number
+*	date of issue
+*	technical features in the patent
+*	keyword
+*	name of inventors
+*	name of company
+*	date of application 
 
 
-o	Espacenet
+*	Espacenet
 The official database of the European Patent Office (EPO). This is the largest free patent database with more than 90 million patents. You can download the full-text part of patents. 
-o	CIPO 
+
+*	CIPO 
 The Canadian Intellectual Property Office (CIPO) oversees the Canadian patent database. Here you can search for patents obtained since the 1870s in French or English. You can search for patents using the following:
 •	keyword
 •	patent document number
 •	patent date
 Branches of the CIPO include:
 •	Canadian Patent Register: focusing on human and veterinary drugs
-o	Google Patents
-This search includes the entire data set in the USPTO, EPO, and WIPO. Google translates the patents into English. Like CIPO, you can search by patent number or keyword. [6]
-o	Free Patents Online
+
+*	Google Patents
+This search includes the entire data set in the USPTO, EPO, and WIPO. Google translates the patents into English. Like CIPO, you can search by patent number or keyword. 
+
+*	Free Patents Online
+
 Sign up for an account at Free Patents Online and get access to:
-•	U.S. patents and applications
-•	European patents
-•	WIPO documents
+
+*	U.S. patents and applications
+*	European patents
+*	WIPO documents
+
 The quick search is only for U.S. patents, but the advanced search includes foreign patents. You can save and download the patents you find.[6] These search algorithms allow you to search through patents using specific phrases. In the comparison system provided by TPE to users on its site, it is possible to search the published patents according to many different criteria (the title of the invention, applicant, IPC class…). There is no algorithm to find an existing patent similarity rate.
 
 
+## 1.4	Solution Statement
 
-
-
-
-
-
-
-1.4	Solution Statement
 As we mentioned above, TPE has 45 patent classes. Our solution in our project is to find out which patent belongs to which class and if there is another patent with the same content in the same class. In this way, we offer a faster and more effective program to our users.
 
 
-1.5	Contribution
+## 1.5	Contribution
+
 Our solution is designed to develop any existing system.
 Background: Our database has been selected for serial and effective results in the background of the project. We chose mongoDB here because of the quick search function in the articles.
 
 
-2.	Literature Search
+# 2.	Literature Search
+
 While working on your project, you have compiled a database of literature that supports your work. Literature sources can and should include the following: 
-2.1	Library Research
+
+## 2.1	Library Research
+
 Start with your library. Do a keyword search of all relevant online or card catalogues. Try different keywords because massive amounts of information are indexed and you must provide the right word that happened to be used to create the original index table. 
-2.2	Internet Research
+
+## 2.2	Internet Research
+
 Exploit the massive Internet resource by using the information tools. Pay attention to only credible web sites. 
-3.	Summary
-3.1	Summary of Conceptual Solution
+
+# 3.	Summary
+
+## 3.1	Summary of Conceptual Solution
+
 This should be a conceptual description defining the solution to the problem. Avoid using code and implementation details here; instead, define the solution in terms of algorithms, pseudo code and clear mathematical reasoning. Also, use figures, tables, and statistics to get your point across. This description will be used in poster preparation.
-3.2	Technology Used
+
+## 3.2	Technology Used
+
 In this project, we used Python, MongoDB and visual studio code as software tools. We preferred a NOSQL - based database for efficient search on the document.
 
-4.	Software Requirements Specification
-4.1	Introduction
-4.1.1	Purpose
+# 4.	Software Requirements Specification
+
+## 4.1	Introduction
+
+### 4.1.1	Purpose
+
 The purpose of this document is to provide information and details about the project to be conducted on patent comparison. Patent comparison will be developed in our project to find similarities of different products with multiple features and to prevent the repeated use of the same names.The most important goal here is that companies will be able to follow up on their own without having to pay extra fees for patent follow-up.
-4.1.2	Scope of Project
+
+### 4.1.2	Scope of Project
+
 Subsection of project
+
 1.	We used MongoDB as the database management system. We preferred Django for web programming. We performed patent search with our search algorithm.
 2.	Our project makes patent classification according to title and content. The patent comparison relates to the comparison of a patented product with a product intended to be produced. Patent Analysis and Comparison is indispensable for preventing negative material and moral consequences that may be encountered later and for correct R & D configuration. We realized programming with Java or Python in our project. After our data set was provided by our company, our first job was to process this data in the database. In doing so, we used various classification and clustering algorithms. Thanks to the structure we created, we performed our transactions quickly and accurately. 
 3.	Our goal is for users to quickly and actively compare patents and see similarity rates. The biggest goal of the system is to perform transactions by taking less time from the users.
 4.	No specification is needed.
 
-4.1.3	Glossary
+### 4.1.3	Glossary
 
 
 A patent for an inventions is granted by government to the inventor, giving the inventor the right to stop others, for a Limited period, from making, using or selling the invention without their permission.
-
-
-
-
 
 
 Table 1 Glossary of SRS
