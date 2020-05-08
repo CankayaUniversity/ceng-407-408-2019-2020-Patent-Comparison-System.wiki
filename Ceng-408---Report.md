@@ -487,11 +487,11 @@ Describe any other requirements. Use this style for the paragraph. Use this styl
 
 ### 5.1.1	 Purpose
 
-
+The purpose of this Software Design Description, "a program capable of Contents Benchmarking Benchmarking Patent" is entitled to provide the details of the project. Target audience, people who want to own and have all invention. The system will create opportunities to compare Patent contents. The program will serve to show us the similarity rate is another patent of the patent. The aim of the Patent Comparison System project is to design the “Content Comparative Patent System için to find the similarities of the contents, both innovative and different from other comparison programs, taking into account the currently used Patent comparison programs. The system will operate in two main modes. The first is “User” mode and the other is “Guest” mode. In User mode, the user will be able to compare the patent he / she wants to compare in detail and see the similarity ratio. It can also generate a patent report or search for patents. In Guest mode, the user will be able to perform limited operations on the system without being a member.
 
 ### 5.1.2	Scope
 
-Describe scope of this section. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
+This document provides a complete description of the design of the Patent Comparison System Project. Procedures for creating, programming, and designing the system environment through Python programming languages will be performed. We decided to use Clustering Algorithms for the operation of the system (K-Means, Neural Networks etc.) We will design our system in English. When the patents are published in Turkish patent institute, our system cannot read it because it is in pdf format. In finding similarity, we will set limits for ourselves and act within that framework. First of all, after the completion of these parts, we intend to do the patent valuation, which is the main purpose of our project.
 
 ### 5.1.3	 Glossary
 Example glossary for SDD.
