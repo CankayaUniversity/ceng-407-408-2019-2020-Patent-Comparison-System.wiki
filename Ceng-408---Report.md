@@ -718,15 +718,12 @@ Users see the patent results they compare.
 
 ### 6.6.17.1	Test Cases
 
-Here list all the related test cases for this feature
-Table 7 Test Cases
-TC ID	Requirements	Priority	Scenario Description
-AP	6.6.15	H	Adding multiple patents to the system.
-     PC	6.6.16	H	Comparing the newly entered patent with others.
-PR	6.6.17	H	List all patent results.
- 
-6.7	Detailed Test Cases
-6.7.1	AP.AD.01
+![Ekran Görüntüsü (45)](https://user-images.githubusercontent.com/48414530/81447080-a3eab500-9184-11ea-8e65-433381fc61a8.png)
+
+## 6.7	Detailed Test Cases
+
+### 6.7.1	AP.AD.01
+
 Table 8 LG.AD.01
 TC_ID	AP.AD.01
 Purpose	Adding patents to the system.
@@ -743,7 +740,8 @@ Procedure		[A01] Admin logs on the system.
 				-
 Cleanup	Logout
 
-6.7.2	AP.GT.01
+### 6.7.2	AP.GT.01
+
 Table 9 AP.GT.01
 TC_ID	AP.GT.01
 Purpose	Adding patents to the system.
@@ -760,7 +758,8 @@ Procedure		[A01] The user must be a member of the system.
 				-
 Cleanup	Logout
 
-6.7.3	PC.AD.01
+### 6.7.3	PC.AD.01
+
 Table 10 LG.AD.01
 TC_ID	PC.AD.01
 Purpose	Patent comparison
@@ -775,7 +774,9 @@ Procedure		[A01] Admin logs on the system.
 		[A04] The system compares.
 				-
 Cleanup	Logout
-6.7.4	PC.GT.01
+
+### 6.7.4	PC.GT.01
+
 Table 11 LG.AD.01
 TC_ID	AP.AD.01
 Purpose	Patent comparison
@@ -791,7 +792,8 @@ Procedure		[A01] Guest logs on the system.
 		[V01] The patent is successfully comparison on the system.
 				-
 Cleanup	Logout
-6.7.5	PR.AD.01
+
+### 6.7.5	PR.AD.01
 		Table 12 LG.AD.01
 TC_ID	AP.AD.01
 Purpose	Viewing patent results
@@ -806,7 +808,9 @@ Procedure		[A01] The manager goes online in the system.
 		[V01] The result are listed in detail.
 				-
 Cleanup	Logout
-6.7.6	PR.GT.01
+
+### 6.7.6	PR.GT.01
+
 Table 13 LG.AD.01
 TC_ID	AP.AD.01
 Purpose	Viewing patent results
@@ -824,35 +828,27 @@ Cleanup	Logout
 
 
 
-7.	Test Results
-7.1	Individual Test Results
-Table 9 Individual Test Results
-TC ID	Priority	Date Run	Run By	Result	Explanation
-LG.AD.01	H	25.04.2016	Ahmet Nuryüzlü	Pass	
-LG.AD.02	H	25.04.2016	Zeki Bahtiyar	Fail	This problem will be fixed in the next release
-…					
+# 7.	Test Results
+## 7.1	Individual Test Results
+
+
 					
-7.2	Summary of Test Results
-Table 10 Test Results
-Priority	Number of TCs	Executed	Passed
-H	25	25	24
-M	60	60	58
-L	70	70	69
-Total	155	155	151
-Describe here if the exit criteria met or not.
-7.3	Exit Criteria
-Describe here if the exit criteria met or not.
-Table 11 Exit Criteria
-Criteria	Met or Not
-100% of the test cases are executed	Y
-95% of the test cases passed	Y
-All High and Medium Priority test cases passed	N
-7.4	Known Problems
+## 7.2	Summary of Test Results
+
+
+## 7.3	Exit Criteria
+
+
+## 7.4	Known Problems
+
 Describe here any known problems.
-7.5	Conclusion
+
+## 7.5	Conclusion
+
 In this section describe the decision whether the product is ready for use or not.
  
-8.	Conclusions
+# 8.	Conclusions
+
 State what you learned from your work. Sometimes this section is labeled Conclusion, Summary or Concluding Remarks. In this section: 
 •	Summarize what you did. This can be viewed as the evidence. 
 •	State what you learned (the actual conclusions that you a drawing). 
