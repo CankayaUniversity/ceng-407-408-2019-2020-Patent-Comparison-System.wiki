@@ -494,38 +494,9 @@ The purpose of this Software Design Description, "a program capable of Contents 
 This document provides a complete description of the design of the Patent Comparison System Project. Procedures for creating, programming, and designing the system environment through Python programming languages will be performed. We decided to use Clustering Algorithms for the operation of the system (K-Means, Neural Networks etc.) We will design our system in English. When the patents are published in Turkish patent institute, our system cannot read it because it is in pdf format. In finding similarity, we will set limits for ourselves and act within that framework. First of all, after the completion of these parts, we intend to do the patent valuation, which is the main purpose of our project.
 
 ### 5.1.3	 Glossary
-Example glossary for SDD.
-Table 2 Glossary of SDD
-Term	Definition
-Alum	Graduate of Jacksonville State University
-Computing and Information Sciences Department
-BDE
-Borland Database Engine
 
-CI
-Configuration Item
+![Ekran Görüntüsü (70)](https://user-images.githubusercontent.com/48415547/81449007-042f2600-9188-11ea-84c0-813b0556908b.png)
 
-CIS	Computing and  Information Sciences Department
-Html	Hyper text markup language
-IEEE
-Institute of Electrical and Electronic Engineers
-QA
-Quality assurance
-SCMP
-Software Configuration Management Plan
-
-SDD
-Software Design Document
-
-SEI
-Software Engineering Institute, Pittsburgh, Pa
-SQAP
-Software Quality Assurance Plan
-
-SRS
-Software Requirement Specification
-Tbd	To be decided
-Tbn	To be named
 Web Site	A place on the world wide web
 
 ### 5.1.4	References
