@@ -580,126 +580,143 @@ Use this style for the paragraph. Use this style for the paragraph. Use this sty
 
 ### 6.1.1	Version Control
 
+![Ekran Görüntüsü (40)](https://user-images.githubusercontent.com/48414530/81446236-2bcfbf80-9183-11ea-8281-775cfef8a511.png)
 
 		
-6.1.2	Overview
+### 6.1.2	Overview
+
 In the testing phase of our project, the effectiveness of our patent comparison system has been tested. At the end of this test, we aimed to show how reliable our project is and how useful it is.
-6.1.3	Scope
+
+### 6.1.3	Scope
+
 The efficiency of our project has been determined within the scope of this document. Briefly, it covers the topics on which our project has been tested. These topics
-o	General Analysis of Patents
-o	Similarity Ratios
-o	Ranking Speed of Similar Patents
-6.1.4	Terminology
-Table 5 Terminology
-Acronym	Definition
-Patent Registration System	Users can add new patents to the system.
-Patent Search System	The user can compare with the patent search system.
-Similarity Ratios	Similarity rates will be shown in percent.
-Similar Patent Representation 	Similar patents will be displayed to the user.
-6.2	Features to be tested
+*	General Analysis of Patents
+*	Similarity Ratios
+*	Ranking Speed of Similar Patents
+
+### 6.1.4	Terminology
+
+PhOTO 
+
+
+
+## 6.2	Features to be tested
+
 We tried to test every detail in our system. Our patent insertion system, patent similarity system, we finally tested our system of presenting similar patents.
-6.2.1	Adding a Patent (AP) 
+
+### 6.2.1	Adding a Patent (AP) 
+
 In this section, the user enters the patent content. There are 2 types of users. Users will save the content of the invention to the system. This is the part where we check whether the patent data saved in the system by our users are recorded correctly or not.
-6.2.2	Patent Comparison (PC) 
+
+### 6.2.2	Patent Comparison (PC) 
+
 In this section, we tested the system that allows users to compare patent files with other patent contents in the system and test the similarity given on the screen.
-6.2.3	  Patent Result (PR)  
+
+### 6.2.3	  Patent Result (PR)  
 
 In this section, we tested the patents listed for our users.
-6.3	Features not to be testes
+
+## 6.3	Features not to be testes
+
 We will determine the criteria for the patent comparison algorithm ourselves. These criteria may vary from person to person, so we cannot test the accuracy of the similarity rate.
-6.4	Item pass / fail criteria
-•	Item Pass
+
+## 6.4	Item pass / fail criteria
+*	Item Pass
+
 In order to accept that our application is successful, the components in our system must work synchronously. All three components in our system (patent insertion, patent comparison, patent result) should work flawlessly.
-•	Fail Criteria
+
+*	Fail Criteria
+
 In order for our system to be considered unsuccessful, our patent addition, patent comparison and patent result display components should not work effectively.
 
-6.4.1	Exit Criteria
-•	100% Test scenarios all worked effectively.
-•	60% Patent addition and patent comparison components worked effectively on the system.
-•	0% No components we have prepared in our system have worked.
+### 6.4.1	Exit Criteria
+
+*	100% Test scenarios all worked effectively.
+*	60% Patent addition and patent comparison components worked effectively on the system.
+*	0% No components we have prepared in our system have worked.
 
 
-6.5	References
-•	https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document(SDD)
-•	https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications(SRS)
+## 6.5	References
 
-6.6	Test design specifications
-6.6.1	Useful_Information Button(GUI_Info)
+*	https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Design-Document(SDD)
+*	https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications(SRS)
+
+## 6.6	Test design specifications
+
+### 6.6.1	Useful_Information Button(GUI_Info)
+
 User can access detailed information about the patent by using this button.
-6.6.2	User Login Button (GUI_UserLog)
+
+### 6.6.2	User Login Button (GUI_UserLog)
+
 The user must login to the system by entering the password in order to use the system.
-6.6.3	 Guest Login Button(GUI_GuesstLog)
+
+### 6.6.3	 Guest Login Button(GUI_GuesstLog)
+
 Users who want to use the application as a guest can use this button
-6.6.4	 See_Old_Reports Button(GUI_SeeRep)
+
+### 6.6.4	 See_Old_Reports Button(GUI_SeeRep)
+
 Member users can use this button to see all the results of their comparison.
-6.6.5	Make_New_Comparison Button (GUI_NewComp)
+
+### 6.6.5	Make_New_Comparison Button (GUI_NewComp)
+
 All users can use this button to compare their patents.
-6.6.6	 Yes_Patent Button(GUI_Yespat)
+
+### 6.6.6	 Yes_Patent Button(GUI_Yespat)
+
 User will use this button if he/she patent owner
-6.6.7	 No_Patent Button(GUI_Nopat)
+
+## 6.6.7	 No_Patent Button(GUI_Nopat)
+
 If the user is not a patent holder, he/she will use this button
-6.6.8	Save_Info Button(GUI_Save)
+
+### 6.6.8	Save_Info Button(GUI_Save)
+
 The user will use this button after entering the data to be entered. The data is saved to the database.
-6.6.9	Exit_Button(GUI_Ex)
+
+### 6.6.9	Exit_Button(GUI_Ex)
+
 Participant can close the application with selecting “Exit” button.
-6.6.10	Admin Login (GUI.ADLG)
+
+### 6.6.10	Admin Login (GUI.ADLG)
+
 Admin have to login to the system by entering password for being able to change patent.
-6.6.11	 Admin Control (GUI.ADC_ADDQ)
+
+### 6.6.11	 Admin Control (GUI.ADC_ADDQ)
+
 Administrators can check the patent contents by entering the system.
-6.6.12	Admin Control Delete Patent (GUI.ADC_DELQ)
+
+### 6.6.12	Admin Control Delete Patent (GUI.ADC_DELQ)
+
 Admins can delete patent from the system by entering the patent ID of the information from the information list.
-6.6.13	Admin Control Update Patent(GUI.ADC_UPDQ)
+
+### 6.6.13	Admin Control Update Patent(GUI.ADC_UPDQ)
+
 Admins can update patent from the system by entering the patent ID of the information from the information list.
 
 
 
 
+### 6.6.14	Test Cases
 
+PHOTO 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-6.6.14	Test Cases
-Here list all the related test cases for this feature
-
-Table 6 Test Cases
-TC ID	Requirements	Priority	Scenario Description
-LG.AD.xx	Give corresponding requirement no	High or Medium or Low	A brief description
-GUI_Info	6.6.1	H	It is accessed in detail about the patent.
-GUI_UserLog	6.2.2	H	Login to the system with a password.
-GUI_GuesstLog	6.6.3	H	Those who do not want to be a member of the system use.
-GUI_SeeRep	6.6.4	H	Members see comparison results
-GUI_NewComp	6.6.5	H	Used for patent comparison
-GUI_Yespat	6.6.6	H	This is the button used by patent holders
-GUI_Nopat	6.6.7	H	Uses this button if the user does not have a patent.
-GUI_Save	6.6.8	H	The data are saved in the database.
-GUI_Ex	6.6.9	H	Exit application panel.
-GUI.ADLG	6.6.10	H	The administrator must log into the system for a patent change.
-GUI.ADC_ADDQ	6.6.11	H	It can check the patent content.
-GUI.ADC_DELQ	6.6.12	H	Administrators can delete patent information from the system.
-GUI.ADC_UPDQ	6.6.13	H	Administrators can update patents in the system.
-6.6.15	Adding a Patent (AP)
+### 6.6.15	Adding a Patent (AP)
 
 Our members can add patents to our system.
-6.6.16	 Patent Comparison (PC)
+
+### 6.6.16	 Patent Comparison (PC)
 
 Those who use it with the patent comparison system can make a patent comparison.
-6.6.17	Patent Result (PR)
+
+### 6.6.17	Patent Result (PR)
 
 Users see the patent results they compare.
 
 
-6.6.17.1	Test Cases
+### 6.6.17.1	Test Cases
+
 Here list all the related test cases for this feature
 Table 7 Test Cases
 TC ID	Requirements	Priority	Scenario Description
