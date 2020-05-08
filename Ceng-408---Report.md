@@ -1,39 +1,6 @@
 
- 
+![Ekran Görüntüsü (36)](https://user-images.githubusercontent.com/48414530/81444530-f7a6cf80-917f-11ea-9e26-8675dacf383c.png)
 
-
- 
-
-
-
-ÇANKAYA UNIVERSITY
-FACULTY OF ENGINEERING
-COMPUTER ENGINEERING DEPARTMENT
-
-
-Project Report
-Version 1
-
-
-CENG 408
-Innovative System Design and Development II
-
-<PROJECT ID>
-<PATENT COMPARISON SYSTEM>
-
-
-Öznur ÖZTÜRK
-201511045
-Mert KIZILDAĞ
-201411032
-Özlem Simay CELKAN 
-201511009
-Neval Zeynep GÜNDEŞLİ
-201511027
-
-
-Advisor: Dr. Öğr.Üyesi Murat SARAN
- 
 Table of Contents
 Table of Contents	ii
 Abstract	v
