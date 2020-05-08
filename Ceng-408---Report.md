@@ -596,7 +596,8 @@ The efficiency of our project has been determined within the scope of this docum
 
 ### 6.1.4	Terminology
 
-![Ekran Görüntüsü (44)](https://user-images.githubusercontent.com/48414530/81446785-1e670500-9184-11ea-863e-f36ee6ee4014.png)
+![Ekran Görüntüsü (42)](https://user-images.githubusercontent.com/48414530/81446971-6c7c0880-9184-11ea-9d27-a82dead4f927.png)
+
 
 ## 6.2	Features to be tested
 
@@ -698,7 +699,9 @@ Admins can update patent from the system by entering the patent ID of the inform
 
 ### 6.6.14	Test Cases
 
-PHOTO 
+
+![Ekran Görüntüsü (44)](https://user-images.githubusercontent.com/48414530/81446785-1e670500-9184-11ea-863e-f36ee6ee4014.png)
+
 
 ### 6.6.15	Adding a Patent (AP)
 
