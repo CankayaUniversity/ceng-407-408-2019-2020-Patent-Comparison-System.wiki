@@ -229,96 +229,132 @@ Subsection of project
 A patent for an inventions is granted by government to the inventor, giving the inventor the right to stop others, for a Limited period, from making, using or selling the invention without their permission.
 
 
-Table 1 Glossary of SRS
-Term	Definition
-PSS - Patent Search System	It is an online system aimed at patent search and comparison. It provides convenience to users and shows fast results.
-The PSS System is simply referred to as "System".
-SME	Small and Medium size Enterprise (the company)
-Turkish Patent and Trademark Institution (TPE)	Public Authority of the PSS System. It is the beneficiary of the project. TPE will use the system to capture, share, distribute and apply information, and compare the clusters with others by obtaining appropriate information from the system.
-Publish	Adding, creating, view, reading, remove and delete patents
-Editor	A member that examines a content submitted to the PSS system by a member, and has the ability to recommend approval of the content for publication or to request that changes be made in the content, and has the ability and the authority to publish the content. Normally, the PSS Coordinator is the Editor.
-Software Requirements Specification	https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Patent-Comparison-System/wiki/Software-Requirements-Specifications(SRS)
-
-Stakeholder	Any person with an interest in the project who is not a developer.
+![Ekran Görüntüsü (38)](https://user-images.githubusercontent.com/48414530/81445586-d0e99880-9181-11ea-91c9-51d3873d9c2b.png)
 	
 	
-
-
-	
-	
-4.1.4	References
+### 4.1.4	References
 
 https://medium.com/@secilcor/scrum-nedi%CC%87r-6a4326951dd8(Development Meth.)
 
- https://www.synopsys.com/blogs/software-security/top-4-software-development-methodologies/(Development Meth.)
-4.1.5	Overview of Document
+https://www.synopsys.com/blogs/software-security/top-4-software-development-methodologies/(Development Meth.)
+
+### 4.1.5	Overview of Document
 
 The remaining content of our SRS document includes product content and usage interfaces. 
 Our SRS document is organized in two stages. The first is to determine the specifications at the beginning of the project and the second is during the project coding. 
-4.2	Overall Description
+
+## 4.2	Overall Description
+
 This section of the SRS should describe the general factors that affect the product and its requirements. This section does not state specific requirements. Instead, it provides a background for those requirements, which are defined in detail in Section 3 of the SRS, and makes them easier to understand.
-4.2.1	Product Perspective
+
+### 4.2.1	Product Perspective
+
 This subsection of the SRS should put the product into perspective with other related products. If the product is independent and totally self-contained, it should be so stated here. If the SRS defines a product that is a component of a larger system, as frequently occurs, then this subsection should relate the requirements of that larger system to functionality of the software and should identify interfaces between that system and the software.  A block diagram showing the major components of the larger system, interconnections, and external interfaces can be helpful.
-4.2.2	Development Methodology
+
+### 4.2.2	Development Methodology
 
 Successful projects are managed well.Therefore, it is very important that we choose the methodology that will work best in our project.While developing the project, we have decided to use Scrum which is an agile software development methodology. Scrum; is one of the project management methodologies and it is used to manage complex software processes. In performing this management, it split the whole and follows a method based on repetition. It provides that the target is achieved through regular feedback and planning. It has a structure that is flexible for needs and open to innovations. Communication and teamwork are very important. The one most advantage of scrum is that reviewing each sprint before moving to another that testing is conducted throughout the process, so permits teams to change the scope of the project at whatever point.
-4.2.3	Product Functions
+
+### 4.2.3	Product Functions
 
 This subsection of the SRS should provide a summary of the major functions that the software will perform. For example, an SRS for an accounting program may use this part to address customer account maintenance, customer statement, and invoice preparation without mentioning the vast amount of detail that each of those functions requires.  Sometimes the function summary that is necessary for this part can be taken directly from the section of the higher-level specification (if one exists) that allocates particular functions to the software product. 
 
 
 Note that for the sake of clarity 
+
 1.	The functions should be organized in a way that makes the list of functions understandable to the customer or to anyone else reading the document for the first time.
+
 2.	Textual or graphical methods can be used to show the different functions and their relationships. Such a diagram is not intended to show a design of a product, but simply shows the logical relationships among variables.
+
 Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
-4.2.3.1	Function 1 (Add a function of your product)
+
+### 4.2.3.1	Function 1 (Add a function of your product)
+
 Describe the function in detail. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
-4.2.3.2	Function 2 (Add a function of your product)
+
+### 4.2.3.2	Function 2 (Add a function of your product)
 Describe the function in detail. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
-4.2.3.3	Function 3 (Add a function of your product)
+
+### 4.2.3.3	Function 3 (Add a function of your product)
 Describe the function in detail. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
-4.2.3.4	Function 3 (Add a function of your product) and so on…
+
+### 4.2.3.4	Function 3 (Add a function of your product) and so on…
 Describe the function in detail. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
-4.2.4	User Characteristics
+
+### 4.2.4	User Characteristics
 This subsection of the SRS should describe those general characteristics of the intended users of the product including educational level, experience, and technical expertise. It should not be used to state specific requirements, but rather should provide the reasons why certain specific requirements are later specified in Section 3 of the SRS.
-4.2.4.1	User Type 1 (Add a user type here)
+
+### 4.2.4.1	User Type 1 (Add a user type here)
+
 Describe the user type in detail. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
-4.2.4.2	User Type 2 (Add a user type here) and so on…
+
+### 4.2.4.2	User Type 2 (Add a user type here) and so on…
+
 Describe the user type in detail. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
-4.2.5	Constraints
+
+### 4.2.5	Constraints
+
 This subsection of the SRS should provide a general description of any other items that will limit the developer’s options. These include
+
 1.	Regulatory policies;
+
 2.	Hardware limitations (e.g., signal timing requirements);
+
 3.	Interfaces to other applications;
+
 4.	Parallel operation;
+
 5.	Audit functions;
+
 6.	Control functions;
+
 7.	Higher-order language requirements;
+
 8.	Signal handshake protocols (e.g., XON-XOFF, ACK-NACK);
+
 9.	Reliability requirements;
+
 10.	Criticality of the application;
+
 11.	Safety and security considerations
-4.2.6	Assumptions and Dependencies
-This subsection of the SRS should list each of the factors that affect the requirements stated in the SRS.  These factors are not design constraints on the software but are, rather, any changes to them that can affect the requirements in the SRS. For example, an assumption may be that a specific operating system will be available on the hardware designated for the software product. If, in fact, the operating system is not available, the SRS would then have to change accordingly. 
-4.3	Requirements Specification
-4.3.1	External Interface Requirements
+
+### 4.2.6	Assumptions and Dependencies
+
+This subsection of the SRS should list each of the factors that affect the requirements stated in the SRS.  These factors are not design constraints on the software but are, rather, any changes to them that can affect the requirements in the SRS. For example, an assumption may be that a specific operating system will be available on the hardware designated for the software product. If, in fact, the operating system is not available, the SRS would then have to change accordingly.
+ 
+## 4.3	Requirements Specification
+
+### 4.3.1	External Interface Requirements
+
 This should be a detailed description of all inputs into and outputs from the software system. It should complement the interface descriptions in section 2 and should not repeat information there.  It should include both content and format as follows:
 1.	Name of item;
+
 2.	Description of purpose;
+
 3.	Source of input or destination of output;
+
 4.	Valid range, accuracy, and/or tolerance;
+
 5.	Units of measure;
+
 6.	Timing;
+
 7.	Relationships to other inputs/outputs;
+
 8.	Screen formats/organization;
+
 9.	Window formats/organization;
+
 10.	Data formats;
+
 11.	Command formats;
+
 12.	End messages.
 
 
 
-4.3.1.1	User interfaces
+### 4.3.1.1	User interfaces
+
 Our software works actively on all web-based platforms. In the user interface, you can:
 o	Register to the system,
 o	Login the system,
@@ -332,39 +368,62 @@ o	You can comment on files uploaded by the user,
 o	Adding data to the database,
 o	Will be able to access information uploaded by the user,
 o	Data statistics on uploaded files.
-4.3.1.2	Hardware interfaces
+
+### 4.3.1.2	Hardware interfaces
+
 Describe the hardware interfaces in detail. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
-4.3.1.3	Software interfaces
+
+### 4.3.1.3	Software interfaces
 
 We developed a web-based software interface during the testing phase of this project. We used the following programs at the software stage.
-o	Visual Studio Code
-o	Django
-o	MongoDB
-4.3.1.4	Communications interfaces
+*	Visual Studio Code
+*	Django
+*	MongoDB
+
+### 4.3.1.4	Communications interfaces
 
 There are no external communications interface requirements.
 
-4.3.2	Functional Requirements
+### 4.3.2	Functional Requirements
+
 Functional requirements should define the fundamental actions that must take place in the software in accepting and processing the inputs and in processing and generating the outputs. These are generally listed as “shall” statements starting with “The system shall …”
 These include
 a.	Validity checks on the inputs
+
 b.	Exact sequence of operations
+
 c.	Responses to abnormal situations, including
+
 1.	Overflow
+
 2.	Communication facilities
+
 3.	Error handling and recovery
+
 d.	Effect of parameters
+
 e.	Relationship of outputs to inputs, including
+
 1.	Input/output sequences
+
 2.	Formulas for input to output conversion
+
 It may be appropriate to partition the functional requirements into subfunctions or subprocesses. This does not imply that the software design will also be partitioned that way.
-4.3.2.1	Functional Requirement 1 (Add a functional requirement)
+
+### 4.3.2.1	Functional Requirement 1 (Add a functional requirement)
+
 Describe the function requirement in detail. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
-4.3.2.2	Functional Requirement 2 (Add a functional requirement)
+
+### 4.3.2.2	Functional Requirement 2 (Add a functional requirement)
+
 Describe the function requirement in detail. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
-4.3.2.3	Functional Requirement 3 (Add a functional requirement) and so on…
+
+### 4.3.2.3	Functional Requirement 3 (Add a functional requirement) and so on…
+
 Describe the function requirement in detail. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
-4.3.3	Performance Requirements
+
+### 4.3.3	Performance Requirements
+
 This subsection should specify both the static and the dynamic numerical requirements placed on the software or on human interaction with the software as a whole. Static numerical requirements may include the following:
 a.	The number of terminals to be supported;
 b.	The number of simultaneous users to be supported;
@@ -383,38 +442,58 @@ b.	Data naming;
 c.	Accounting procedures;
 Audit tracing.
 For example, this could specify the requirement for software to trace processing activity. Such traces are needed for some applications to meet minimum regulatory or financial standards. An audit trace requirement may, for example, state that all changes to a payroll database must be recorded in a trace file with before and after values.
-4.3.5	Software system attributes
+
+### 4.3.5	Software system attributes
+
 There are a number of attributes of software that can serve as requirements. It is important that required attributes be specified so that their achievement can be objectively verified. Subsections provide a partial list of examples.
-4.3.5.1	Reliability
+
+### 4.3.5.1	Reliability
+
 This should specify the factors required to establish the required reliability of the software system at time of delivery.
-4.3.5.2	Availability
+
+### 4.3.5.2	Availability
+
 This should specify the factors required to guarantee a defined availability level for the entire system such as checkpoint, recovery, and restart.
-4.3.5.3	Security
+
+### 4.3.5.3	Security
+
 This should specify the factors that protect the software from accidental or malicious access, use, modification, destruction, or disclosure. Specific requirements in this area could include the need to
 a.	Utilize certain cryptographical techniques;
 b.	Keep specific log or history data sets;
 c.	Assign certain functions to different modules;
 d.	Restrict communications between some areas of the program;
 e.	Check data integrity for critical variables.
-4.3.5.4	Maintainability
+
+### 4.3.5.4	Maintainability
+
 This should specify attributes of software that relate to the ease of maintenance of the software itself. There may be some requirement for certain modularity, interfaces, complexity, etc. Requirements should not be placed here just because they are thought to be good design practices.
-4.3.5.5	Portability
+
+### 4.3.5.5	Portability
+
 This should specify attributes of software that relate to the ease of porting the software to other host machines and/or operating systems. This may include the following:
 a.	Percentage of components with host-dependent code;
 b.	Percentage of code that is host dependent;
 c.	Use of a proven portable language;
 d.	Use of a particular compiler or language subset;
 e.	Use of a particular operating system.
-4.3.6	Other Requirements
+
+### 4.3.6	Other Requirements
+
 Describe any other requirements. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
  
-5.	Software Design Description
-5.1	Introduction
-5.1.1	 Purpose
+# 5.	Software Design Description
+
+## 5.1	Introduction
+
+### 5.1.1	 Purpose
+
 Describe purpose of this section. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
-5.1.2	Scope
+
+### 5.1.2	Scope
+
 Describe scope of this section. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
-5.1.3	 Glossary
+
+### 5.1.3	 Glossary
 Example glossary for SDD.
 Table 2 Glossary of SDD
 Term	Definition
@@ -448,82 +527,60 @@ Software Requirement Specification
 Tbd	To be decided
 Tbn	To be named
 Web Site	A place on the world wide web
-5.1.4	References
+
+### 5.1.4	References
+
 References for your SDD document.
-5.1.5	Overview of document
+
+### 5.1.5	Overview of document
+
 Give an overview of SDD document. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
-5.2	Deployment diagram
+
+## 5.2	Deployment diagram
+
 Give a deployment diagram (figures, tables etc.) for your project process. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
-5.3	Architecture design (You can use your sections and headers)
+
+## 5.3	Architecture design (You can use your sections and headers)
+
 Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
-5.3.1	SDD subsections here…
+
+### 5.3.1	SDD subsections here…
+
 Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
-5.3.2	SDD subsections here…
+
+### 5.3.2	SDD subsections here…
+
 Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
-5.4	Data structure design (You can use your sections and headers)
-Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Example DB table:
-Table 3 Data Field Type
-Attribute Name	Attribute Type	Attribute Size
-LastName	String	30
-FirstName	String	30
-MaidenName	String	30
-Address1	String	50
-Address2	String	50
-City	String	30
-State	String	2
-Zip	Int	6
-Year	Int	4
-AdditionalDegrees	String	50
-Spouse	String	30
-Children	String	50
-CurrentEmployment	String	50
-ReceiveEmails	Boolean	1
+
+### 5.4	Data structure design (You can use your sections and headers)
+
 		
-5.5	Use case realizations
-Describe use case realizations and provide figures. Use this style for the paragraph. Sample figure:
- 
-Figure 1 System Sequence Diagram
-Always cite your figures, table inside the text.
-5.5.1	Use Case: Use Case 1 (Add use cases here)
-Refer to use cases provided in SRS. Provide and cite figures…
- 
-Figure 2 Survey Sequence Diagram
+## 5.5	Use case realizations
 
-5.5.2	Use Case: Use Case 2 (Add use cases here) and so on…
-Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. 
-5.6	Interface design
-Illustrate the interface design, provide figures, screenshots. Cite and explain each figure. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. 
- 
-Figure 3 Home page
 
- 
-Figure 4 Home page
-Provide other screenshots.
-5.7	 Help system design
-Describe help system / user manuals for your product.
-5.8	Index
- 
-Borland Database Engine, 13
-Configuration Item, 13
-Database, 13
-Institute of Electrical & Electronic Engineers, 13
-Quality Assurance, 13, 14
-Software Configuration Management Plan, 13
-Software Design Document, 13
-Software Engineering Institute, 13
-Software Quality Assurance Plan, 14
-Software Requirement Document, 14
-System, 18
-Use Case, 16
+### 5.5.1	Use Case: Use Case 1 (Add use cases here)
  
 
-6.	Test Plan
-6.1	Introduction
-6.1.1	Version Control
-Table 4 Version Control
-Version No	Description of Changes	Date
-1.0	First Version	July 04, 2020
-		
+### 5.5.2	Use Case: Use Case 2 (Add use cases here) and so on…
+
+
+## 5.6	Interface design
+
+## 5.7	 Help system design
+
+## 5.8 Index
+ 
+
+
+ 
+
+# 6.	Test Plan
+
+## 6.1	Introduction
+
+### 6.1.1	Version Control
+
+
 		
 6.1.2	Overview
 In the testing phase of our project, the effectiveness of our patent comparison system has been tested. At the end of this test, we aimed to show how reliable our project is and how useful it is.
