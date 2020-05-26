@@ -533,6 +533,8 @@ Use this style for the paragraph. Use this style for the paragraph. Use this sty
 
 
 ### 5.5.1	Use Case: Use Case 1 (Add use cases here)
+
+![use case1](https://user-images.githubusercontent.com/48415547/82893218-57abbd00-9f59-11ea-95c2-fb5933722a1d.png)
  
 
 ### 5.5.2	Use Case: Use Case 2 (Add use cases here) and so on…
