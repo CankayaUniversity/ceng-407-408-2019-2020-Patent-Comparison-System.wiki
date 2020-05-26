@@ -525,8 +525,7 @@ Use this style for the paragraph. Use this style for the paragraph. Use this sty
 
 ### 5.4	Data structure design (You can use your sections and headers)
 
-![database](https://user-images.githubusercontent.com/48415547/82846031-9a38af80-9eef-11ea-9095-cc741dd524f2.png)
-
+![daatabase](https://user-images.githubusercontent.com/48415547/82893699-14058300-9f5a-11ea-8721-8c29f498e454.png)
 
 		
 ## 5.5	Use case realizations
