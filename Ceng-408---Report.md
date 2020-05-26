@@ -513,7 +513,7 @@ Give an overview of SDD document. Use this style for the paragraph. Use this sty
 
 ## 5.3	Architecture design (You can use your sections and headers)
 
-Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
+Summary: This system is used by guest, user and administrator. The guest user does not need to log in. The guest can save personal information, exit system, compare patent. The user can enter, save and update personal information and exit system, compare patents, view reports and search for patents. In addition, an administrator can delete an account, approve participant accounts, and add a new administrator.
 
 ### 5.3.1	SDD subsections here…
 
