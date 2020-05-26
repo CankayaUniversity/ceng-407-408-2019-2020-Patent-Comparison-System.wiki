@@ -544,9 +544,23 @@ Exception: Database connection may fail.
 
 Message Conditions: None
 
-### 5.3.1	SDD subsections here…
+### 5.3.1	Options Menu
 
-Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
+Summary: The user can perform transactions on the system with or without a member. The user can see the similarity percentage of his searches with other patents.(Kullanıcı sistem üzerinde üye olarak ya da üye olmadan da işlem yapabilir. Kullanıcı yaptığı aramaların diğer patentlerle benzerlik yüzdelerini görebilir.)
+
+Actor : User
+
+Prerequisite: The user must be able to select the search from the options button.
+
+Basic Sequence:
+
+The user can search and become a member.
+
+The user can select the continue button without being a member.
+
+The user can view the search results.
+
+Exception: None
 
 ### 5.3.2	SDD subsections here…
 
