@@ -564,7 +564,9 @@ Exception: None
 
 ### 5.3.2	SDD subsections here…
 
-Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
+![class](https://user-images.githubusercontent.com/48415547/82899799-3c927a80-9f64-11ea-9cee-354ccc9d1375.png)
+
+
 
 ### 5.4	Data structure design (You can use your sections and headers)
 
