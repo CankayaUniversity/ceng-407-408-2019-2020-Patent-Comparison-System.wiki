@@ -539,6 +539,8 @@ Use this style for the paragraph. Use this style for the paragraph. Use this sty
 
 ### 5.5.2	Use Case: Use Case 2 (Add use cases here) and so on…
 
+![use case2](https://user-images.githubusercontent.com/48415547/82893419-a2c5d000-9f59-11ea-9acd-11bc3dbdc066.png)
+
 
 ## 5.6	Interface design
 
