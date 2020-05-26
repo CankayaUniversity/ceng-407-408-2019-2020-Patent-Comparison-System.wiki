@@ -562,9 +562,16 @@ The user can view the search results.
 
 Exception: None
 
-### 5.3.2	SDD subsections here…
+### 5.3.2	Class and Activity Diagram
 
 ![class](https://user-images.githubusercontent.com/48415547/82899799-3c927a80-9f64-11ea-9cee-354ccc9d1375.png)
+
+![activity](https://user-images.githubusercontent.com/48415547/82900194-d5c19100-9f64-11ea-97ce-a245aab10266.png)
+
+Figure 2 - Activity diagram
+
+This diagram shows how our program can be used by users. The user can continue with or without a member. The user enters the search for the patent name he wishes to investigate. System searches according to similarity ratio. Then these rates are listed.
+
 
 
 
