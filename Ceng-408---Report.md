@@ -518,16 +518,26 @@ Summary: This system is used by guest, user and administrator. The guest user do
 Basic arrays:
 
 •	If an account is not available, the user must register.
+
 •	The user must login to the system by entering the username and password.
+
 •	The user can update their personal information by selecting the update button from the user menu.
+
 •	User can search through patent search button.
-•	User can compare patent using patent comparison button
+
+•	User can compare patent using patent comparison button.
+
 •	The user can view their reports.
+
 •	The user can browse the site without being a member.
+
 •	The administrator can delete a user account by selecting the delete button from the admin menu.
+
 •	The administrator can confirm a recently registered user account by selecting confirm from the admin menu.
+
 •	The administrator can add a new administrator by selecting the Add new administrator button from the admin 
         menu.
+
 •	The user can exit the system by selecting the exit button.
 
 ### 5.3.1	SDD subsections here…
