@@ -541,6 +541,7 @@ Basic arrays:
 •	The user can exit the system by selecting the exit button.
 
 Exception: Database connection may fail.
+
 Message Conditions: None
 
 ### 5.3.1	SDD subsections here…
