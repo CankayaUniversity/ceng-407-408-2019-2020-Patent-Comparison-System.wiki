@@ -509,7 +509,7 @@ Give an overview of SDD document. Use this style for the paragraph. Use this sty
 
 ## 5.2	Deployment diagram
 
-Give a deployment diagram (figures, tables etc.) for your project process. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph. Use this style for the paragraph.
+![deployment](https://user-images.githubusercontent.com/48415547/82895257-98f19c00-9f5c-11ea-9fcd-43e5cf160cc2.png)
 
 ## 5.3	Architecture design (You can use your sections and headers)
 
@@ -526,8 +526,7 @@ Use this style for the paragraph. Use this style for the paragraph. Use this sty
 ### 5.4	Data structure design (You can use your sections and headers)
 
 ![daatabase](https://user-images.githubusercontent.com/48415547/82893699-14058300-9f5a-11ea-8721-8c29f498e454.png)
-
-		
+	
 ## 5.5	Use case realizations
 
 
@@ -539,7 +538,6 @@ Use this style for the paragraph. Use this style for the paragraph. Use this sty
 ### 5.5.2	Use Case: Use Case 2 (Add use cases here) and so on…
 
 ![use case2](https://user-images.githubusercontent.com/48415547/82893419-a2c5d000-9f59-11ea-9acd-11bc3dbdc066.png)
-
 
 ## 5.6	Interface design
 
